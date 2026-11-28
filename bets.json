@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-28.2",
+  "version": "2026-11-28.3",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -9804,6 +9804,33 @@
         }
       ],
       "accepted_date_pt": "2026-11-28"
+    },
+    {
+      "ticket_id": "1019737793",
+      "sport": "CFB",
+      "stake": 11,
+      "towin": 29.81,
+      "accepted_date_pt": "2026-11-28",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "BG1128",
+          "side": "h",
+          "line": -4,
+          "odds": -105,
+          "lab": "BG",
+          "needs": "Bowling Green win by 5 or more (-4 vs Massachusetts; win by exactly 4 = push)"
+        },
+        {
+          "type": "sp",
+          "game": "WAKE1128",
+          "side": "h",
+          "line": -14,
+          "odds": -111,
+          "lab": "WAKE",
+          "needs": "Wake Forest win by 15 or more (-14 vs Duke; win by exactly 14 = push)"
+        }
+      ]
     }
   ],
   "futures": [
