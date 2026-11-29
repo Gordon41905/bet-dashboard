@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-28.4",
+  "version": "2026-11-29.1",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -500,6 +500,16 @@
       "Utah State",
       "Texas State",
       "20261128"
+    ],
+    "FRES1128": [
+      "Fresno State",
+      "Oregon State",
+      "20261128"
+    ],
+    "HOU1128": [
+      "Houston",
+      "Baylor",
+      "20261128"
     ]
   },
   "nfl_games": {
@@ -786,6 +796,16 @@
     "SF1129": [
       "San Francisco 49ers",
       "Seattle Seahawks",
+      "20261129"
+    ],
+    "MIN1129": [
+      "Minnesota Vikings",
+      "Atlanta Falcons",
+      "20261129"
+    ],
+    "HOU1129": [
+      "Houston Texans",
+      "Baltimore Ravens",
       "20261129"
     ]
   },
@@ -10033,6 +10053,157 @@
         }
       ],
       "accepted_date_pt": "2026-11-28"
+    },
+    {
+      "ticket_id": "1020048400",
+      "sport": "NFL",
+      "stake": 11,
+      "towin": 117.59,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "MIN1129",
+          "side": "h",
+          "line": -6,
+          "odds": -120,
+          "lab": "MIN",
+          "needs": "Minnesota Vikings win by 7 or more (-6 vs Atlanta, bought \u00bd; win by exactly 6 = push)"
+        },
+        {
+          "type": "sp",
+          "game": "IND1129",
+          "side": "a",
+          "line": -3,
+          "odds": -136,
+          "lab": "NYG",
+          "needs": "New York Giants win by 4 or more (-3 at Indianapolis, bought \u00bd; win by exactly 3 = push)"
+        },
+        {
+          "type": "sp",
+          "game": "HOU1129",
+          "side": "h",
+          "line": -6.5,
+          "odds": -110,
+          "lab": "HOU",
+          "needs": "Houston Texans win by 7 or more (-6\u00bd vs Baltimore)"
+        },
+        {
+          "type": "sp",
+          "game": "SF1129",
+          "side": "h",
+          "line": 1,
+          "odds": -108,
+          "lab": "SF",
+          "needs": "San Francisco 49ers win, or lose by exactly 1 = push (+1 vs Seattle)"
+        }
+      ],
+      "accepted_date_pt": "2026-11-29"
+    },
+    {
+      "ticket_id": "1020047781",
+      "sport": "NFL",
+      "stake": 33,
+      "towin": 88.11,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "SF1129",
+          "side": "h",
+          "line": 1,
+          "odds": -108,
+          "lab": "SF",
+          "needs": "San Francisco 49ers win, or lose by exactly 1 = push (+1 vs Seattle)"
+        },
+        {
+          "type": "sp",
+          "game": "HOU1129",
+          "side": "h",
+          "line": -6.5,
+          "odds": -110,
+          "lab": "HOU",
+          "needs": "Houston Texans win by 7 or more (-6\u00bd vs Baltimore)"
+        }
+      ],
+      "accepted_date_pt": "2026-11-29"
+    },
+    {
+      "ticket_id": "1020047383",
+      "sport": "NFL",
+      "stake": 55,
+      "towin": 127.05,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "IND1129",
+          "side": "a",
+          "line": -3,
+          "odds": -136,
+          "lab": "NYG",
+          "needs": "New York Giants win by 4 or more (-3 at Indianapolis, bought \u00bd; win by exactly 3 = push)"
+        },
+        {
+          "type": "sp",
+          "game": "HOU1129",
+          "side": "h",
+          "line": -6.5,
+          "odds": -110,
+          "lab": "HOU",
+          "needs": "Houston Texans win by 7 or more (-6\u00bd vs Baltimore)"
+        }
+      ],
+      "accepted_date_pt": "2026-11-29"
+    },
+    {
+      "ticket_id": "1019870624",
+      "sport": "CFB",
+      "stake": 11,
+      "towin": 28.16,
+      "legs": [
+        {
+          "type": "tot",
+          "game": "FRES1128",
+          "ou": "u",
+          "line": 59.5,
+          "odds": -110,
+          "lab": "U59.5",
+          "needs": "59 or fewer total points, Oregon State + Fresno State (under 59\u00bd)"
+        },
+        {
+          "type": "sp",
+          "game": "FRES1128",
+          "side": "h",
+          "line": 0,
+          "odds": -115,
+          "lab": "FRES",
+          "needs": "Fresno State beats Oregon State, or a tie pushes (pick'em vs Oregon State)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1019870308",
+      "sport": "CFB",
+      "stake": 44,
+      "towin": 110.44,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "HOU1128",
+          "side": "a",
+          "line": 3.5,
+          "odds": -115,
+          "lab": "BAY",
+          "needs": "Baylor win, or lose by 3 or fewer (+3\u00bd at Houston)"
+        },
+        {
+          "type": "sp",
+          "game": "USU1128",
+          "side": "a",
+          "line": -7,
+          "odds": -114,
+          "lab": "TXST",
+          "needs": "Texas State win by 8 or more (-7 at Utah State; win by exactly 7 = push)"
+        }
+      ]
     }
   ],
   "futures": [
