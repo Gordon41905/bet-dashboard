@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-28.3",
+  "version": "2026-11-28.4",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -485,6 +485,21 @@
       "Clemson",
       "South Carolina",
       "20261128"
+    ],
+    "ALA1128": [
+      "Alabama",
+      "Auburn",
+      "20261128"
+    ],
+    "ORE1128": [
+      "Oregon",
+      "Washington",
+      "20261128"
+    ],
+    "USU1128": [
+      "Utah State",
+      "Texas State",
+      "20261128"
     ]
   },
   "nfl_games": {
@@ -762,6 +777,16 @@
       "Pittsburgh Steelers",
       "Denver Broncos",
       "20261127"
+    ],
+    "IND1129": [
+      "Indianapolis Colts",
+      "New York Giants",
+      "20261129"
+    ],
+    "SF1129": [
+      "San Francisco 49ers",
+      "Seattle Seahawks",
+      "20261129"
     ]
   },
   "tickets": [
@@ -9831,6 +9856,183 @@
           "needs": "Wake Forest win by 15 or more (-14 vs Duke; win by exactly 14 = push)"
         }
       ]
+    },
+    {
+      "ticket_id": "1019823133",
+      "sport": "NFL",
+      "stake": 11,
+      "towin": 29.92,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "IND1129",
+          "side": "a",
+          "line": -5.5,
+          "odds": -105,
+          "lab": "NYG",
+          "needs": "New York Giants win by 6 or more (-5\u00bd at Indianapolis)"
+        },
+        {
+          "type": "sp",
+          "game": "SF1129",
+          "side": "h",
+          "line": 1.5,
+          "odds": -110,
+          "lab": "SF",
+          "needs": "San Francisco 49ers win, or lose by exactly 1 = push (+1\u00bd vs Seattle)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1019822760",
+      "sport": "NFL",
+      "stake": 22,
+      "towin": 20.0,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "SF1129",
+          "side": "h",
+          "line": 1.5,
+          "odds": -110,
+          "lab": "SF",
+          "needs": "San Francisco 49ers win, or lose by exactly 1 = push (+1\u00bd vs Seattle)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1019822506",
+      "sport": "CFB",
+      "stake": 11,
+      "towin": 145.75,
+      "legs": [
+        {
+          "type": "tot",
+          "game": "ALA1128",
+          "ou": "u",
+          "line": 52.5,
+          "odds": null,
+          "lab": "U52.5",
+          "needs": "52 or fewer total points, Auburn + Alabama (under 52\u00bd)"
+        },
+        {
+          "type": "sp",
+          "game": "ALA1128",
+          "side": "h",
+          "line": -12.5,
+          "odds": null,
+          "lab": "ALA",
+          "needs": "Alabama win by 13 or more (-12\u00bd vs Auburn)"
+        },
+        {
+          "type": "tot",
+          "game": "ORE1128",
+          "ou": "u",
+          "line": 51.5,
+          "odds": null,
+          "lab": "U51.5",
+          "needs": "51 or fewer total points, Washington + Oregon (under 51\u00bd)"
+        },
+        {
+          "type": "sp",
+          "game": "ORE1128",
+          "side": "h",
+          "line": -12.5,
+          "odds": null,
+          "lab": "ORE",
+          "needs": "Oregon win by 13 or more (-12\u00bd vs Washington)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1019821169",
+      "sport": "CFB",
+      "stake": 11,
+      "towin": 29.15,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "USU1128",
+          "side": "a",
+          "line": -7,
+          "odds": -105,
+          "lab": "TXST",
+          "needs": "Texas State win by 8 or more (-7 at Utah State; win by exactly 7 = push)"
+        },
+        {
+          "type": "sp",
+          "game": "ORE1128",
+          "side": "h",
+          "line": -13.5,
+          "odds": -115,
+          "lab": "ORE",
+          "needs": "Oregon win by 14 or more (-13\u00bd vs Washington)"
+        }
+      ],
+      "accepted_date_pt": "2026-11-28"
+    },
+    {
+      "ticket_id": "1019820507",
+      "sport": "CFB",
+      "stake": 33,
+      "towin": 78.87,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "USU1128",
+          "side": "a",
+          "line": -7,
+          "odds": -105,
+          "lab": "TXST",
+          "needs": "Texas State win by 8 or more (-7 at Utah State; win by exactly 7 = push)"
+        },
+        {
+          "type": "sp",
+          "game": "ORE1128",
+          "side": "h",
+          "line": -12.5,
+          "odds": -135,
+          "lab": "ORE",
+          "needs": "Oregon win by 13 or more (-12\u00bd vs Washington, bought 1)"
+        }
+      ],
+      "accepted_date_pt": "2026-11-28"
+    },
+    {
+      "ticket_id": "1019820327",
+      "sport": "CFB",
+      "stake": 33,
+      "towin": 203.61,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "ALA1128",
+          "side": "h",
+          "line": -13,
+          "odds": -105,
+          "lab": "ALA",
+          "needs": "Alabama win by 14 or more (-13 vs Auburn; win by exactly 13 = push)"
+        },
+        {
+          "type": "sp",
+          "game": "ORE1128",
+          "side": "h",
+          "line": -13.5,
+          "odds": -115,
+          "lab": "ORE",
+          "needs": "Oregon win by 14 or more (-13\u00bd vs Washington)"
+        },
+        {
+          "type": "sp",
+          "game": "USU1128",
+          "side": "a",
+          "line": -7,
+          "odds": -105,
+          "lab": "TXST",
+          "needs": "Texas State win by 8 or more (-7 at Utah State; win by exactly 7 = push)"
+        }
+      ],
+      "accepted_date_pt": "2026-11-28"
     }
   ],
   "futures": [
