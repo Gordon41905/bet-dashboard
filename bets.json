@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-29.1",
+  "version": "2026-11-29.2",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -806,6 +806,11 @@
     "HOU1129": [
       "Houston Texans",
       "Baltimore Ravens",
+      "20261129"
+    ],
+    "CLE1129": [
+      "Cleveland Browns",
+      "Las Vegas Raiders",
       "20261129"
     ]
   },
@@ -10202,6 +10207,32 @@
           "odds": -114,
           "lab": "TXST",
           "needs": "Texas State win by 8 or more (-7 at Utah State; win by exactly 7 = push)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1020173899",
+      "sport": "NFL",
+      "stake": 44,
+      "towin": 127.6,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "CLE1129",
+          "side": "h",
+          "line": -6.5,
+          "odds": null,
+          "lab": "CLE",
+          "needs": "Cleveland Browns win by 7 or more (-6\u00bd vs Las Vegas)"
+        },
+        {
+          "type": "tot",
+          "game": "CLE1129",
+          "ou": "u",
+          "line": 37.5,
+          "odds": null,
+          "lab": "U37.5",
+          "needs": "37 or fewer total points, Raiders + Browns (under 37\u00bd)"
         }
       ]
     }
