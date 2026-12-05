@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-04.2",
+  "version": "2026-12-05.1",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -529,6 +529,21 @@
     "BUF1205": [
       "Buffalo",
       "Toledo",
+      "20261205"
+    ],
+    "GA1205": [
+      "Georgia",
+      "Texas",
+      "20261205"
+    ],
+    "IND1205": [
+      "Indiana",
+      "UCLA",
+      "20261205"
+    ],
+    "UTSA1205": [
+      "UTSA",
+      "North Texas",
       "20261205"
     ]
   },
@@ -10556,6 +10571,213 @@
           "odds": -115,
           "lab": "SDSU",
           "needs": "San Diego State win, or lose by 16 or fewer (+17 at Boise State, PAC 12 Championship)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1021787130",
+      "sport": "CFB",
+      "stake": 11,
+      "towin": 134.2,
+      "accepted_date_pt": "2026-12-05",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "GA1205",
+          "side": "h",
+          "line": -8.5,
+          "odds": null,
+          "lab": "UGA",
+          "needs": "Georgia win by 9 or more (-8\u00bd vs Texas, SEC Championship)"
+        },
+        {
+          "type": "tot",
+          "game": "GA1205",
+          "ou": "o",
+          "line": 43.5,
+          "odds": null,
+          "lab": "O43.5",
+          "needs": "44 or more total points, Texas + Georgia (over 43\u00bd)"
+        },
+        {
+          "type": "tot",
+          "game": "IND1205",
+          "ou": "u",
+          "line": 39.5,
+          "odds": null,
+          "lab": "U39.5",
+          "needs": "39 or fewer total points, UCLA + Indiana (under 39\u00bd)"
+        },
+        {
+          "type": "sp",
+          "game": "IND1205",
+          "side": "h",
+          "line": -13.5,
+          "odds": null,
+          "lab": "IND",
+          "needs": "Indiana win by 14 or more (-13\u00bd vs UCLA, Big 10 Championship)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1021786638",
+      "sport": "CFB",
+      "stake": 11,
+      "towin": 24.2,
+      "accepted_date_pt": "2026-12-05",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "GA1205",
+          "side": "h",
+          "line": -8.5,
+          "odds": null,
+          "lab": "UGA",
+          "needs": "Georgia win by 9 or more (-8\u00bd vs Texas, SEC Championship)"
+        },
+        {
+          "type": "tot",
+          "game": "GA1205",
+          "ou": "o",
+          "line": 43.5,
+          "odds": null,
+          "lab": "O43.5",
+          "needs": "44 or more total points, Texas + Georgia (over 43\u00bd)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1021776039",
+      "sport": "CFB",
+      "stake": 33,
+      "towin": 79.2,
+      "accepted_date_pt": "2026-12-05",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "GA1205",
+          "side": "h",
+          "line": -8,
+          "odds": -112,
+          "lab": "UGA",
+          "needs": "Georgia win by 9 or more (-8 vs Texas, SEC Championship; exactly 8 pushes)"
+        },
+        {
+          "type": "sp",
+          "game": "IND1205",
+          "side": "h",
+          "line": -13.5,
+          "odds": -125,
+          "lab": "IND",
+          "needs": "Indiana win by 14 or more (-13\u00bd vs UCLA, bought \u00bd, Big 10 Championship)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1021775979",
+      "sport": "CFB",
+      "stake": 22,
+      "towin": 116.82,
+      "accepted_date_pt": "2026-12-05",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "GA1205",
+          "side": "h",
+          "line": -8,
+          "odds": -112,
+          "lab": "UGA",
+          "needs": "Georgia win by 9 or more (-8 vs Texas, SEC Championship; exactly 8 pushes)"
+        },
+        {
+          "type": "sp",
+          "game": "UTSA1205",
+          "side": "h",
+          "line": -4,
+          "odds": -119,
+          "lab": "UTSA",
+          "needs": "UTSA win by 5 or more (-4 vs North Texas, American Championship)"
+        },
+        {
+          "type": "sp",
+          "game": "IND1205",
+          "side": "h",
+          "line": -13.5,
+          "odds": -125,
+          "lab": "IND",
+          "needs": "Indiana win by 14 or more (-13\u00bd vs UCLA, bought \u00bd, Big 10 Championship)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1021775846",
+      "sport": "CFB",
+      "stake": 22,
+      "towin": 54.56,
+      "accepted_date_pt": "2026-12-05",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "GA1205",
+          "side": "h",
+          "line": -8,
+          "odds": -112,
+          "lab": "UGA",
+          "needs": "Georgia win by 9 or more (-8 vs Texas, SEC Championship; exactly 8 pushes)"
+        },
+        {
+          "type": "sp",
+          "game": "UTSA1205",
+          "side": "h",
+          "line": -4,
+          "odds": -119,
+          "lab": "UTSA",
+          "needs": "UTSA win by 5 or more (-4 vs North Texas, American Championship)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1021775446",
+      "sport": "CFB",
+      "stake": 33,
+      "towin": 29.46,
+      "accepted_date_pt": "2026-12-05",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "GA1205",
+          "side": "h",
+          "line": -8,
+          "odds": -112,
+          "lab": "UGA",
+          "needs": "Georgia win by 9 or more (-8 vs Texas, SEC Championship; exactly 8 pushes)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1021194974",
+      "sport": "NFL",
+      "stake": 11,
+      "towin": 29.04,
+      "accepted_date_pt": "2026-12-03",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "LAR1203",
+          "side": "h",
+          "line": 1,
+          "odds": -110,
+          "lab": "LAR",
+          "needs": "Los Angeles Rams win (+1 vs Kansas City; a 1-point loss pushes)"
+        },
+        {
+          "type": "tot",
+          "game": "LAR1203",
+          "ou": "o",
+          "line": 43.5,
+          "odds": -110,
+          "lab": "O43.5",
+          "needs": "44 or more total points, Chiefs + Rams (over 43\u00bd)"
         }
       ]
     }
