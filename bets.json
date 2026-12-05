@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-30.2",
+  "version": "2026-12-04.1",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -510,6 +510,16 @@
       "Houston",
       "Baylor",
       "20261128"
+    ],
+    "GASO1204": [
+      "Georgia Southern",
+      "Louisiana Tech",
+      "20261204"
+    ],
+    "BSU1204": [
+      "Boise State",
+      "San Diego State",
+      "20261204"
     ]
   },
   "nfl_games": {
@@ -817,6 +827,11 @@
       "Tampa Bay Buccaneers",
       "Carolina Panthers",
       "20261130"
+    ],
+    "LAR1203": [
+      "Los Angeles Rams",
+      "Kansas City Chiefs",
+      "20261203"
     ]
   },
   "tickets": [
@@ -10293,6 +10308,102 @@
           "needs": "43 or more total points, Panthers + Buccaneers (over 42, bought 1\u00bd; exactly 42 pushes)"
         }
       ]
+    },
+    {
+      "ticket_id": "1021500234",
+      "sport": "CFB",
+      "stake": 22,
+      "towin": 20.0,
+      "legs": [
+        {
+          "type": "tot",
+          "game": "BSU1204",
+          "ou": "u",
+          "line": 55.5,
+          "odds": -110,
+          "lab": "U55.5",
+          "needs": "55 or fewer total points, San Diego State + Boise State (under 55\u00bd)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1021425426",
+      "sport": "CFB",
+      "stake": 11,
+      "towin": 9.24,
+      "accepted_date_pt": "2026-12-04",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "GASO1204",
+          "side": "h",
+          "line": -3,
+          "odds": -119,
+          "lab": "GASO",
+          "needs": "Georgia Southern win by 4 or more (-3 vs Louisiana Tech, Sun Belt Championship)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1021425323",
+      "sport": "NCAAB",
+      "stake": 22,
+      "towin": 21.57,
+      "accepted_date_pt": "2026-12-04",
+      "legs": [
+        {
+          "type": "ml",
+          "game": "ILL1204",
+          "side": "h",
+          "odds": -200,
+          "lab": "ILL",
+          "needs": "Illinois Fighting Illini beat UConn"
+        },
+        {
+          "type": "ml",
+          "game": "SHU1204",
+          "side": "h",
+          "odds": -315,
+          "lab": "SHU",
+          "needs": "Seton Hall Pirates beat Kansas State"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1021425038",
+      "sport": "NCAAB",
+      "stake": 22,
+      "towin": 16.79,
+      "accepted_date_pt": "2026-12-04",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "ILL1204",
+          "side": "h",
+          "line": -3.5,
+          "odds": -131,
+          "lab": "ILL",
+          "needs": "Illinois win by 4 or more (-3\u00bd vs UConn, bought 1)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1021194753",
+      "sport": "NFL",
+      "stake": 22,
+      "towin": 18.33,
+      "accepted_date_pt": "2026-12-03",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "LAR1203",
+          "side": "h",
+          "line": 1.5,
+          "odds": -120,
+          "lab": "LAR",
+          "needs": "Los Angeles Rams win, or lose by 1 (+1\u00bd vs Kansas City, bought \u00bd)"
+        }
+      ]
     }
   ],
   "futures": [
@@ -10583,6 +10694,16 @@
       "Texas Tech Red Raiders",
       "San Diego State Aztecs",
       "20261127"
+    ],
+    "ILL1204": [
+      "Illinois Fighting Illini",
+      "UConn Huskies",
+      "20261204"
+    ],
+    "SHU1204": [
+      "Seton Hall Pirates",
+      "Kansas State Wildcats",
+      "20261204"
     ]
   },
   "featured_ticket_ids": [
