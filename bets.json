@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-04.1",
+  "version": "2026-12-04.2",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -520,6 +520,16 @@
       "Boise State",
       "San Diego State",
       "20261204"
+    ],
+    "MIA1205": [
+      "Miami",
+      "Wake Forest",
+      "20261205"
+    ],
+    "BUF1205": [
+      "Buffalo",
+      "Toledo",
+      "20261205"
     ]
   },
   "nfl_games": {
@@ -832,6 +842,21 @@
       "Los Angeles Rams",
       "Kansas City Chiefs",
       "20261203"
+    ],
+    "CHI1206": [
+      "Chicago Bears",
+      "Jacksonville Jaguars",
+      "20261206"
+    ],
+    "NO1206": [
+      "New Orleans Saints",
+      "Green Bay Packers",
+      "20261206"
+    ],
+    "TB1206": [
+      "Tampa Bay Buccaneers",
+      "Los Angeles Chargers",
+      "20261206"
     ]
   },
   "tickets": [
@@ -10402,6 +10427,135 @@
           "odds": -120,
           "lab": "LAR",
           "needs": "Los Angeles Rams win, or lose by 1 (+1\u00bd vs Kansas City, bought \u00bd)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1021537380",
+      "sport": "CFB",
+      "stake": 11,
+      "towin": 28.71,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "MIA1205",
+          "side": "a",
+          "line": 3,
+          "odds": -112,
+          "lab": "WAKE",
+          "needs": "Wake Forest win, or lose by 2 or fewer (+3 at Miami, ACC Championship)"
+        },
+        {
+          "type": "sp",
+          "game": "BUF1205",
+          "side": "h",
+          "line": 7.5,
+          "odds": -110,
+          "lab": "BUFF",
+          "needs": "Buffalo win, or lose by 7 or fewer (+7\u00bd vs Toledo, MAC Championship)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1021537104",
+      "sport": "CFB",
+      "stake": 22,
+      "towin": 19.64,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "MIA1205",
+          "side": "a",
+          "line": 3,
+          "odds": -112,
+          "lab": "WAKE",
+          "needs": "Wake Forest win, or lose by 2 or fewer (+3 at Miami, ACC Championship)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1021537037",
+      "sport": "CFB",
+      "stake": 11,
+      "towin": 10.0,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "BUF1205",
+          "side": "h",
+          "line": 7.5,
+          "odds": -110,
+          "lab": "BUFF",
+          "needs": "Buffalo win, or lose by 7 or fewer (+7\u00bd vs Toledo, MAC Championship)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1021526245",
+      "sport": "NFL",
+      "stake": 11,
+      "towin": 27.28,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "NO1206",
+          "side": "h",
+          "line": 6,
+          "odds": -116,
+          "lab": "NO",
+          "needs": "New Orleans Saints win, or lose by 5 or fewer (+6 vs Green Bay)"
+        },
+        {
+          "type": "sp",
+          "game": "CHI1206",
+          "side": "a",
+          "line": 3,
+          "odds": -115,
+          "lab": "JAX",
+          "needs": "Jacksonville Jaguars win, or lose by 2 or fewer (+3 at Chicago)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1021526159",
+      "sport": "NFL",
+      "stake": 11,
+      "towin": 27.39,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "TB1206",
+          "side": "a",
+          "line": 6,
+          "odds": -115,
+          "lab": "LAC",
+          "needs": "Los Angeles Chargers win, or lose by 5 or fewer (+6 at Tampa Bay)"
+        },
+        {
+          "type": "sp",
+          "game": "CHI1206",
+          "side": "a",
+          "line": 3,
+          "odds": -115,
+          "lab": "JAX",
+          "needs": "Jacksonville Jaguars win, or lose by 2 or fewer (+3 at Chicago)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1021500815",
+      "sport": "CFB",
+      "stake": 11,
+      "towin": 9.57,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "BSU1204",
+          "side": "a",
+          "line": 17,
+          "odds": -115,
+          "lab": "SDSU",
+          "needs": "San Diego State win, or lose by 16 or fewer (+17 at Boise State, PAC 12 Championship)"
         }
       ]
     }
