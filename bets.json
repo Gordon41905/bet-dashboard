@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-05.1",
+  "version": "2026-12-05.2",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -10778,6 +10778,78 @@
           "odds": -110,
           "lab": "O43.5",
           "needs": "44 or more total points, Chiefs + Rams (over 43\u00bd)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1021809691",
+      "sport": "CFB",
+      "stake": 11,
+      "towin": 93.72,
+      "accepted_date_pt": "2026-12-05",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "IND1205",
+          "side": "h",
+          "line": -13.5,
+          "odds": null,
+          "lab": "IND",
+          "needs": "Indiana win by 14 or more (-13\u00bd vs UCLA, Big 10 Championship)"
+        },
+        {
+          "type": "tot",
+          "game": "IND1205",
+          "ou": "o",
+          "line": 40.5,
+          "odds": null,
+          "lab": "O40.5",
+          "needs": "41 or more total points, UCLA + Indiana (over 40\u00bd)"
+        },
+        {
+          "type": "sp",
+          "game": "UTSA1205",
+          "side": "h",
+          "line": -4.5,
+          "odds": null,
+          "lab": "UTSA",
+          "needs": "UTSA win by 5 or more (-4\u00bd vs North Texas, American Championship)"
+        },
+        {
+          "type": "tot",
+          "game": "UTSA1205",
+          "ou": "o",
+          "line": 57.5,
+          "odds": null,
+          "lab": "O57.5",
+          "needs": "58 or more total points, North Texas + UTSA (over 57\u00bd)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1021809410",
+      "sport": "CFB",
+      "stake": 11,
+      "towin": 19.8,
+      "accepted_date_pt": "2026-12-05",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "IND1205",
+          "side": "h",
+          "line": -13.5,
+          "odds": null,
+          "lab": "IND",
+          "needs": "Indiana win by 14 or more (-13\u00bd vs UCLA, Big 10 Championship)"
+        },
+        {
+          "type": "tot",
+          "game": "IND1205",
+          "ou": "o",
+          "line": 40.5,
+          "odds": null,
+          "lab": "O40.5",
+          "needs": "41 or more total points, UCLA + Indiana (over 40\u00bd)"
         }
       ]
     }
