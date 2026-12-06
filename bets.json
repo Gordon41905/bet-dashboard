@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-05.3",
+  "version": "2026-12-06.1",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -871,6 +871,11 @@
     "TB1206": [
       "Tampa Bay Buccaneers",
       "Los Angeles Chargers",
+      "20261206"
+    ],
+    "NYG1206": [
+      "New York Giants",
+      "San Francisco 49ers",
       "20261206"
     ]
   },
@@ -10850,6 +10855,60 @@
           "odds": null,
           "lab": "O40.5",
           "needs": "41 or more total points, UCLA + Indiana (over 40\u00bd)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1022066646",
+      "sport": "NFL",
+      "stake": 22,
+      "towin": 18.33,
+      "accepted_date_pt": "2026-12-06",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "NYG1206",
+          "side": "a",
+          "line": -4.5,
+          "odds": null,
+          "lab": "SF",
+          "needs": "San Francisco 49ers win by 5 or more (live -4\u00bd at New York Giants)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1022064144",
+      "sport": "NFL",
+      "stake": 5,
+      "towin": 4.0,
+      "accepted_date_pt": "2026-12-06",
+      "legs": [
+        {
+          "type": "tot",
+          "game": "NYG1206",
+          "ou": "o",
+          "line": 53.5,
+          "odds": null,
+          "lab": "O53.5",
+          "needs": "54 or more total points, 49ers + Giants (over 53\u00bd, live)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1022060626",
+      "sport": "NFL",
+      "stake": 11,
+      "towin": 8.46,
+      "accepted_date_pt": "2026-12-06",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "NYG1206",
+          "side": "a",
+          "line": -6.5,
+          "odds": null,
+          "lab": "SF",
+          "needs": "San Francisco 49ers win by 7 or more (live -6\u00bd at New York Giants)"
         }
       ]
     }
