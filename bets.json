@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-06.1",
+  "version": "2026-12-06.2",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -876,6 +876,31 @@
     "NYG1206": [
       "New York Giants",
       "San Francisco 49ers",
+      "20261206"
+    ],
+    "SEA1207": [
+      "Seattle Seahawks",
+      "Dallas Cowboys",
+      "20261207"
+    ],
+    "ARI1206": [
+      "Arizona Cardinals",
+      "Philadelphia Eagles",
+      "20261206"
+    ],
+    "PIT1206": [
+      "Pittsburgh Steelers",
+      "Houston Texans",
+      "20261206"
+    ],
+    "MIN1206": [
+      "Minnesota Vikings",
+      "Carolina Panthers",
+      "20261206"
+    ],
+    "NE1206": [
+      "New England Patriots",
+      "Buffalo Bills",
       "20261206"
     ]
   },
@@ -10909,6 +10934,197 @@
           "odds": null,
           "lab": "SF",
           "needs": "San Francisco 49ers win by 7 or more (live -6\u00bd at New York Giants)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1022107538",
+      "sport": "NFL",
+      "stake": 11,
+      "towin": 30.69,
+      "accepted_date_pt": "2026-12-06",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "SEA1207",
+          "side": "h",
+          "line": -7,
+          "odds": -105,
+          "lab": "SEA",
+          "needs": "Seattle Seahawks win by 8 or more (-7 vs Dallas, Monday Night Football; win by exactly 7 pushes)"
+        },
+        {
+          "type": "tot",
+          "game": "SEA1207",
+          "ou": "u",
+          "line": 51.5,
+          "odds": -106,
+          "lab": "U51.5",
+          "needs": "51 or fewer total points, Cowboys + Seahawks (under 51\u00bd)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1022105762",
+      "sport": "NFL",
+      "stake": 33,
+      "towin": 84.15,
+      "accepted_date_pt": "2026-12-06",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "ARI1206",
+          "side": "a",
+          "line": -4,
+          "odds": -112,
+          "lab": "PHI",
+          "needs": "Philadelphia Eagles win by 5 or more (-4 at Arizona; win by exactly 4 pushes)"
+        },
+        {
+          "type": "tot",
+          "game": "PIT1206",
+          "ou": "u",
+          "line": 36.5,
+          "odds": -114,
+          "lab": "U36.5",
+          "needs": "36 or fewer total points, Texans + Steelers (under 36\u00bd, bought \u00bd)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1022105832",
+      "sport": "NFL",
+      "stake": 22,
+      "towin": 55.0,
+      "accepted_date_pt": "2026-12-06",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "MIN1206",
+          "side": "h",
+          "line": -7.5,
+          "odds": null,
+          "lab": "MIN",
+          "needs": "Minnesota Vikings win by 8 or more (-7\u00bd vs Carolina)"
+        },
+        {
+          "type": "tot",
+          "game": "MIN1206",
+          "ou": "o",
+          "line": 44.5,
+          "odds": null,
+          "lab": "O44.5",
+          "needs": "45 or more total points, Panthers + Vikings (over 44\u00bd)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1022105584",
+      "sport": "NFL",
+      "stake": 22,
+      "towin": 228.25,
+      "accepted_date_pt": "2026-12-06",
+      "legs": [
+        {
+          "type": "tot",
+          "game": "NE1206",
+          "ou": "o",
+          "line": 44.5,
+          "odds": null,
+          "lab": "O44.5",
+          "needs": "45 or more total points, Bills + Patriots (over 44\u00bd)"
+        },
+        {
+          "type": "sp",
+          "game": "NE1206",
+          "side": "a",
+          "line": -8.5,
+          "odds": null,
+          "lab": "BUF",
+          "needs": "Buffalo Bills win by 9 or more (-8\u00bd at New England)"
+        },
+        {
+          "type": "sp",
+          "game": "MIN1206",
+          "side": "h",
+          "line": -7.5,
+          "odds": null,
+          "lab": "MIN",
+          "needs": "Minnesota Vikings win by 8 or more (-7\u00bd vs Carolina)"
+        },
+        {
+          "type": "tot",
+          "game": "MIN1206",
+          "ou": "o",
+          "line": 44.5,
+          "odds": null,
+          "lab": "O44.5",
+          "needs": "45 or more total points, Panthers + Vikings (over 44\u00bd)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1022105176",
+      "sport": "NFL",
+      "stake": 11,
+      "towin": 24.75,
+      "accepted_date_pt": "2026-12-06",
+      "legs": [
+        {
+          "type": "tot",
+          "game": "NE1206",
+          "ou": "o",
+          "line": 44.5,
+          "odds": null,
+          "lab": "O44.5",
+          "needs": "45 or more total points, Bills + Patriots (over 44\u00bd)"
+        },
+        {
+          "type": "sp",
+          "game": "NE1206",
+          "side": "a",
+          "line": -8.5,
+          "odds": null,
+          "lab": "BUF",
+          "needs": "Buffalo Bills win by 9 or more (-8\u00bd at New England)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1022104691",
+      "sport": "NFL",
+      "stake": 11,
+      "towin": 10.48,
+      "accepted_date_pt": "2026-12-06",
+      "legs": [
+        {
+          "type": "sp1h",
+          "game": "NE1206",
+          "side": "a",
+          "line": -6,
+          "odds": -105,
+          "lab": "BUF",
+          "needs": "Buffalo Bills lead by 7 or more at halftime (1st half -6 at New England; lead by exactly 6 pushes)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1022104691-2",
+      "sport": "NFL",
+      "stake": 11,
+      "towin": 10.48,
+      "accepted_date_pt": "2026-12-06",
+      "review_needed": true,
+      "review_note": "Slip displayed the same ticket number 1022104691 as the Buffalo 1H -6 ticket; confirm the real ID.",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "NE1206",
+          "side": "a",
+          "line": -8.5,
+          "odds": -105,
+          "lab": "BUF",
+          "needs": "Buffalo Bills win by 9 or more (-8\u00bd at New England)"
         }
       ]
     }
