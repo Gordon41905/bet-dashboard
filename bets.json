@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-06.2",
+  "version": "2026-12-06.3",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -11125,6 +11125,58 @@
           "odds": -105,
           "lab": "BUF",
           "needs": "Buffalo Bills win by 9 or more (-8\u00bd at New England)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1022179150",
+      "sport": "NFL",
+      "stake": 11,
+      "towin": 24.09,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "SEA1207",
+          "side": "a",
+          "line": 7.5,
+          "odds": -130,
+          "lab": "DAL",
+          "needs": "Dallas Cowboys win, or lose by 7 or fewer (+7\u00bd at Seattle, bought \u00bd)"
+        },
+        {
+          "type": "tot",
+          "game": "SEA1207",
+          "ou": "o",
+          "line": 51,
+          "odds": -124,
+          "lab": "O51",
+          "needs": "52 or more total points, Cowboys + Seahawks (over 51, bought \u00bd; exactly 51 pushes)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1022178952",
+      "sport": "NFL",
+      "stake": 33,
+      "towin": 79.53,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "SEA1207",
+          "side": "h",
+          "line": -6.5,
+          "odds": -120,
+          "lab": "SEA",
+          "needs": "Seattle Seahawks win by 7 or more (-6\u00bd vs Dallas, bought \u00bd)"
+        },
+        {
+          "type": "tot",
+          "game": "SEA1207",
+          "ou": "u",
+          "line": 52,
+          "odds": -116,
+          "lab": "U52",
+          "needs": "51 or fewer total points, Cowboys + Seahawks (under 52, bought \u00bd; exactly 52 pushes)"
         }
       ]
     }
