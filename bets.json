@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-06.4",
+  "version": "2026-12-06.5",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -11194,6 +11194,23 @@
           "odds": null,
           "lab": "HOU",
           "needs": "Houston Texans win by 4 or more (live -3\u00bd at Pittsburgh)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1022187060",
+      "sport": "NFL",
+      "stake": 33,
+      "towin": 28.7,
+      "legs": [
+        {
+          "type": "tot",
+          "game": "PIT1206",
+          "ou": "u",
+          "line": 33.5,
+          "odds": null,
+          "lab": "U33.5",
+          "needs": "33 or fewer total points, Texans + Steelers (under 33\u00bd, live)"
         }
       ]
     }
