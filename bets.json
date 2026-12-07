@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-06.3",
+  "version": "2026-12-06.4",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -11177,6 +11177,23 @@
           "odds": -116,
           "lab": "U52",
           "needs": "51 or fewer total points, Cowboys + Seahawks (under 52, bought \u00bd; exactly 52 pushes)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1022186621",
+      "sport": "NFL",
+      "stake": 22,
+      "towin": 22.0,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "PIT1206",
+          "side": "a",
+          "line": -3.5,
+          "odds": null,
+          "lab": "HOU",
+          "needs": "Houston Texans win by 4 or more (live -3\u00bd at Pittsburgh)"
         }
       ]
     }
