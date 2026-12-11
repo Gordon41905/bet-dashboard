@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-06.6",
+  "version": "2026-12-10.1",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -342,7 +342,7 @@
       "20261121"
     ],
     "SJSU1121": [
-      "San Jos\u00e9 State",
+      "San José State",
       "UNLV",
       "20261121"
     ],
@@ -902,6 +902,11 @@
       "New England Patriots",
       "Buffalo Bills",
       "20261206"
+    ],
+    "NE1210": [
+      "New England Patriots",
+      "Minnesota Vikings",
+      "20261210"
     ]
   },
   "tickets": [
@@ -2469,7 +2474,7 @@
         {
           "type": "sp",
           "game": "OKC",
-          "needs": "Thunder win by 8 or more (-7\u00bd vs Nuggets, bought \u00bd)",
+          "needs": "Thunder win by 8 or more (-7½ vs Nuggets, bought ½)",
           "odds": -121,
           "side": "h",
           "line": -7.5,
@@ -2485,7 +2490,7 @@
         {
           "type": "tot",
           "game": "OKC",
-          "needs": "236 or fewer total points, Nuggets + Thunder (Under 236\u00bd, bought \u00bd)",
+          "needs": "236 or fewer total points, Nuggets + Thunder (Under 236½, bought ½)",
           "odds": -115,
           "ou": "u",
           "line": 236.5
@@ -2655,7 +2660,7 @@
         {
           "type": "sp",
           "game": "MIL",
-          "needs": "Bulls win, or lose by 1 or fewer (+1\u00bd at Bucks, bought \u00bd)",
+          "needs": "Bulls win, or lose by 1 or fewer (+1½ at Bucks, bought ½)",
           "odds": -121,
           "side": "a",
           "line": 1.5,
@@ -2702,7 +2707,7 @@
         {
           "type": "sp",
           "game": "MIL",
-          "needs": "Bulls win, or lose by 1 or fewer (+1\u00bd at Bucks, bought \u00bd)",
+          "needs": "Bulls win, or lose by 1 or fewer (+1½ at Bucks, bought ½)",
           "odds": -121,
           "side": "a",
           "line": 1.5,
@@ -2726,7 +2731,7 @@
         {
           "type": "sp",
           "game": "BOS",
-          "needs": "Knicks win, or lose by 3 or fewer (+3\u00bd at Celtics, bought \u00bd)",
+          "needs": "Knicks win, or lose by 3 or fewer (+3½ at Celtics, bought ½)",
           "odds": -124,
           "side": "a",
           "line": 3.5,
@@ -2735,7 +2740,7 @@
         {
           "type": "tot",
           "game": "BOS",
-          "needs": "220 or more total points, Knicks + Celtics (over 219\u00bd, bought \u00bd)",
+          "needs": "220 or more total points, Knicks + Celtics (over 219½, bought ½)",
           "odds": -115,
           "ou": "o",
           "line": 219.5
@@ -2773,7 +2778,7 @@
         {
           "type": "sp",
           "game": "BOS",
-          "needs": "Celtics win by 3 or more (-2\u00bd vs Knicks)",
+          "needs": "Celtics win by 3 or more (-2½ vs Knicks)",
           "odds": -115,
           "side": "h",
           "line": -2.5,
@@ -2802,7 +2807,7 @@
         {
           "type": "tot",
           "game": "WS1",
-          "needs": "7 or more total runs, Rays + Brewers (over 6\u00bd)",
+          "needs": "7 or more total runs, Rays + Brewers (over 6½)",
           "odds": -115,
           "ou": "o",
           "line": 6.5
@@ -2922,7 +2927,7 @@
         {
           "type": "sp",
           "game": "MICH1024",
-          "needs": "Indiana wins by 7 or more (-6\u00bd at Michigan, bought 1 point)",
+          "needs": "Indiana wins by 7 or more (-6½ at Michigan, bought 1 point)",
           "odds": -146,
           "side": "a",
           "line": -6.5,
@@ -3077,7 +3082,7 @@
         {
           "type": "tot",
           "game": "WS2",
-          "needs": "7 or more total runs, Rays + Brewers (over 6\u00bd)",
+          "needs": "7 or more total runs, Rays + Brewers (over 6½)",
           "odds": -103,
           "ou": "o",
           "line": 6.5
@@ -3092,7 +3097,7 @@
         {
           "type": "sp",
           "game": "ARST1024",
-          "needs": "Georgia State wins by 3 or more (-2\u00bd at Arkansas State)",
+          "needs": "Georgia State wins by 3 or more (-2½ at Arkansas State)",
           "odds": -115,
           "side": "a",
           "line": -2.5,
@@ -3116,7 +3121,7 @@
         {
           "type": "sp",
           "game": "ARST1024",
-          "needs": "Georgia State wins by 3 or more (-2\u00bd at Arkansas State)",
+          "needs": "Georgia State wins by 3 or more (-2½ at Arkansas State)",
           "odds": -115,
           "side": "a",
           "line": -2.5,
@@ -3156,7 +3161,7 @@
         {
           "type": "tot",
           "game": "KEN1024",
-          "needs": "51 or more total points, Vanderbilt + Kentucky (over 50\u00bd, bought \u00bd)",
+          "needs": "51 or more total points, Vanderbilt + Kentucky (over 50½, bought ½)",
           "odds": -125,
           "ou": "o",
           "line": 50.5
@@ -3189,7 +3194,7 @@
         {
           "type": "tot",
           "game": "WS2",
-          "needs": "7 or more total runs, Rays + Brewers (over 6\u00bd)",
+          "needs": "7 or more total runs, Rays + Brewers (over 6½)",
           "odds": null,
           "ou": "o",
           "line": 6.5
@@ -3228,7 +3233,7 @@
         {
           "type": "sp",
           "game": "CLEM1024",
-          "needs": "Virginia Tech wins, or loses by 2 or fewer (+2\u00bd at Clemson)",
+          "needs": "Virginia Tech wins, or loses by 2 or fewer (+2½ at Clemson)",
           "odds": -103,
           "side": "a",
           "line": 2.5,
@@ -3237,7 +3242,7 @@
         {
           "type": "sp",
           "game": "ARST1024",
-          "needs": "Georgia State wins by 3 or more (-2\u00bd at Arkansas State)",
+          "needs": "Georgia State wins by 3 or more (-2½ at Arkansas State)",
           "odds": -115,
           "side": "a",
           "line": -2.5,
@@ -3262,7 +3267,7 @@
         {
           "type": "sp",
           "game": "CLEM1024",
-          "needs": "Virginia Tech wins, or loses by 2 or fewer (+2\u00bd at Clemson)",
+          "needs": "Virginia Tech wins, or loses by 2 or fewer (+2½ at Clemson)",
           "odds": -103,
           "side": "a",
           "line": 2.5,
@@ -3271,7 +3276,7 @@
         {
           "type": "sp",
           "game": "ARST1024",
-          "needs": "Georgia State wins by 3 or more (-2\u00bd at Arkansas State)",
+          "needs": "Georgia State wins by 3 or more (-2½ at Arkansas State)",
           "odds": -115,
           "side": "a",
           "line": -2.5,
@@ -3350,7 +3355,7 @@
         {
           "type": "sp",
           "game": "NO1025",
-          "needs": "Saints win, or lose by 3 or fewer (+3\u00bd vs Steelers, Paris)",
+          "needs": "Saints win, or lose by 3 or fewer (+3½ vs Steelers, Paris)",
           "odds": -133,
           "side": "h",
           "line": 3.5,
@@ -3366,7 +3371,7 @@
         {
           "type": "sp",
           "game": "NO1025",
-          "needs": "Saints win, or lose by 3 or fewer (+3\u00bd vs Steelers, Paris)",
+          "needs": "Saints win, or lose by 3 or fewer (+3½ vs Steelers, Paris)",
           "odds": -133,
           "side": "h",
           "line": 3.5,
@@ -3382,7 +3387,7 @@
         {
           "type": "sp",
           "game": "DET1025",
-          "needs": "Packers win, or lose by 3 or fewer (+3\u00bd at Lions)",
+          "needs": "Packers win, or lose by 3 or fewer (+3½ at Lions)",
           "odds": -105,
           "side": "a",
           "line": 3.5,
@@ -3391,7 +3396,7 @@
         {
           "type": "sp",
           "game": "NO1025",
-          "needs": "Saints win, or lose by 3 or fewer (+3\u00bd vs Steelers, Paris)",
+          "needs": "Saints win, or lose by 3 or fewer (+3½ vs Steelers, Paris)",
           "odds": -133,
           "side": "h",
           "line": 3.5,
@@ -3431,7 +3436,7 @@
         {
           "type": "sp",
           "game": "DET1025",
-          "needs": "Packers win, or lose by 3 or fewer (+3\u00bd at Lions)",
+          "needs": "Packers win, or lose by 3 or fewer (+3½ at Lions)",
           "odds": -105,
           "side": "a",
           "line": 3.5,
@@ -3514,7 +3519,7 @@
         {
           "type": "sp",
           "game": "SEA1025",
-          "needs": "Chiefs win, or lose by 3 or fewer (+3\u00bd at Seahawks)",
+          "needs": "Chiefs win, or lose by 3 or fewer (+3½ at Seahawks)",
           "odds": null,
           "side": "a",
           "line": 3.5,
@@ -3619,7 +3624,7 @@
         {
           "type": "sp",
           "game": "SEA1025",
-          "needs": "Seahawks win by 4 or more (live -3\u00bd)",
+          "needs": "Seahawks win by 4 or more (live -3½)",
           "odds": -115,
           "side": "h",
           "line": -3.5,
@@ -3659,7 +3664,7 @@
         {
           "type": "sp",
           "game": "PHI1025",
-          "needs": "76ers win, or lose by 10 or fewer (live +10\u00bd vs Pistons)",
+          "needs": "76ers win, or lose by 10 or fewer (live +10½ vs Pistons)",
           "odds": -115,
           "side": "h",
           "line": 10.5,
@@ -4100,7 +4105,7 @@
         {
           "type": "sp",
           "game": "GB1029",
-          "needs": "Packers win by 4 or more (bought from -3\u00bd; win by exactly 3 = push)",
+          "needs": "Packers win by 4 or more (bought from -3½; win by exactly 3 = push)",
           "odds": -130,
           "side": "h",
           "line": -3.0,
@@ -4173,7 +4178,7 @@
         {
           "type": "sp",
           "game": "MIN1030",
-          "needs": "Clippers win, or lose by 7 or fewer (+7\u00bd at Timberwolves, bought \u00bd)",
+          "needs": "Clippers win, or lose by 7 or fewer (+7½ at Timberwolves, bought ½)",
           "odds": -121,
           "side": "a",
           "line": 7.5,
@@ -4223,7 +4228,7 @@
         {
           "type": "sp",
           "game": "SAC1030",
-          "needs": "Sacramento State wins, or loses by 7 or fewer (+7\u00bd vs Kent State, bought \u00bd)",
+          "needs": "Sacramento State wins, or loses by 7 or fewer (+7½ vs Kent State, bought ½)",
           "odds": -121,
           "side": "h",
           "line": 7.5,
@@ -4280,7 +4285,7 @@
         {
           "type": "sp",
           "game": "MISS1031",
-          "needs": "Auburn wins, or loses by 11 or fewer (+11\u00bd at Ole Miss)",
+          "needs": "Auburn wins, or loses by 11 or fewer (+11½ at Ole Miss)",
           "odds": -110,
           "side": "a",
           "line": 11.5,
@@ -4296,7 +4301,7 @@
         {
           "type": "sp",
           "game": "SYR1031",
-          "needs": "Syracuse wins, or loses by 10 or fewer (+10\u00bd vs SMU, bought \u00bd)",
+          "needs": "Syracuse wins, or loses by 10 or fewer (+10½ vs SMU, bought ½)",
           "odds": -126,
           "side": "h",
           "line": 10.5,
@@ -4312,7 +4317,7 @@
         {
           "type": "sp",
           "game": "WMU1031",
-          "needs": "Western Michigan wins by 14 or more (-13\u00bd vs Bowling Green)",
+          "needs": "Western Michigan wins by 14 or more (-13½ vs Bowling Green)",
           "odds": -117,
           "side": "h",
           "line": -13.5,
@@ -4321,7 +4326,7 @@
         {
           "type": "sp",
           "game": "MD1031",
-          "needs": "Illinois wins by 3 or more (-2\u00bd at Maryland)",
+          "needs": "Illinois wins by 3 or more (-2½ at Maryland)",
           "odds": -113,
           "side": "a",
           "line": -2.5,
@@ -4330,7 +4335,7 @@
         {
           "type": "sp",
           "game": "NCST1031",
-          "needs": "NC State wins by 10 or more (-9\u00bd vs California)",
+          "needs": "NC State wins by 10 or more (-9½ vs California)",
           "odds": -110,
           "side": "h",
           "line": -9.5,
@@ -4346,7 +4351,7 @@
         {
           "type": "sp",
           "game": "NCST1031",
-          "needs": "NC State wins by 10 or more (-9\u00bd vs California)",
+          "needs": "NC State wins by 10 or more (-9½ vs California)",
           "odds": -110,
           "side": "h",
           "line": -9.5,
@@ -4355,7 +4360,7 @@
         {
           "type": "sp",
           "game": "TTU1031",
-          "needs": "Arizona wins, or loses by 3 or fewer (+3\u00bd at Texas Tech)",
+          "needs": "Arizona wins, or loses by 3 or fewer (+3½ at Texas Tech)",
           "odds": -106,
           "side": "a",
           "line": 3.5,
@@ -4380,7 +4385,7 @@
         {
           "type": "sp",
           "game": "NCST1031",
-          "needs": "NC State wins by 10 or more (-9\u00bd vs California)",
+          "needs": "NC State wins by 10 or more (-9½ vs California)",
           "odds": -115,
           "side": "h",
           "line": -9.5,
@@ -4396,7 +4401,7 @@
         {
           "type": "sp",
           "game": "TCU1031",
-          "needs": "TCU wins by 7 or more (-6\u00bd vs Kansas)",
+          "needs": "TCU wins by 7 or more (-6½ vs Kansas)",
           "odds": -115,
           "side": "h",
           "line": -6.5,
@@ -4405,7 +4410,7 @@
         {
           "type": "sp",
           "game": "LIB1031",
-          "needs": "Liberty wins by 14 or more (-13\u00bd vs FIU, bought \u00bd)",
+          "needs": "Liberty wins by 14 or more (-13½ vs FIU, bought ½)",
           "odds": -117,
           "side": "h",
           "line": -13.5,
@@ -4421,7 +4426,7 @@
         {
           "type": "sp",
           "game": "ORE1031",
-          "needs": "Oregon wins by 4 or more (-3\u00bd vs Northwestern)",
+          "needs": "Oregon wins by 4 or more (-3½ vs Northwestern)",
           "odds": -120,
           "side": "h",
           "line": -3.5,
@@ -4446,7 +4451,7 @@
         {
           "type": "sp",
           "game": "BYU1031",
-          "needs": "Arizona State wins, or loses by 17 or fewer (+17\u00bd at BYU, bought \u00bd)",
+          "needs": "Arizona State wins, or loses by 17 or fewer (+17½ at BYU, bought ½)",
           "odds": -115,
           "side": "a",
           "line": 17.5,
@@ -4462,7 +4467,7 @@
         {
           "type": "sp",
           "game": "LIB1031",
-          "needs": "Liberty wins by 14 or more (-13\u00bd vs FIU, bought \u00bd)",
+          "needs": "Liberty wins by 14 or more (-13½ vs FIU, bought ½)",
           "odds": -117,
           "side": "h",
           "line": -13.5,
@@ -4478,7 +4483,7 @@
         {
           "type": "ttot",
           "game": "UGA1031",
-          "needs": "Georgia scores 34 or more vs Florida (team total over 33\u00bd)",
+          "needs": "Georgia scores 34 or more vs Florida (team total over 33½)",
           "odds": -150,
           "side": "h",
           "ou": "o",
@@ -4504,7 +4509,7 @@
         {
           "type": "tot",
           "game": "TEX1031",
-          "needs": "Mississippi State-Texas total under 49\u00bd (49 or fewer)",
+          "needs": "Mississippi State-Texas total under 49½ (49 or fewer)",
           "odds": -110,
           "ou": "u",
           "line": 49.5,
@@ -4520,7 +4525,7 @@
         {
           "type": "tot",
           "game": "TEX1031",
-          "needs": "Mississippi State-Texas total under 49\u00bd (49 or fewer)",
+          "needs": "Mississippi State-Texas total under 49½ (49 or fewer)",
           "odds": -110,
           "ou": "u",
           "line": 49.5,
@@ -4536,7 +4541,7 @@
         {
           "type": "sp",
           "game": "ISU1031",
-          "needs": "Oklahoma State wins by 10 or more (-9\u00bd at Iowa State)",
+          "needs": "Oklahoma State wins by 10 or more (-9½ at Iowa State)",
           "odds": -121,
           "side": "a",
           "line": -9.5,
@@ -4545,7 +4550,7 @@
         {
           "type": "sp",
           "game": "FSU1031",
-          "needs": "Florida State wins by 5 or more (-4\u00bd vs Clemson, bought \u00bd)",
+          "needs": "Florida State wins by 5 or more (-4½ vs Clemson, bought ½)",
           "odds": -117,
           "side": "h",
           "line": -4.5,
@@ -4561,7 +4566,7 @@
         {
           "type": "sp",
           "game": "FSU1031",
-          "needs": "Florida State wins by 5 or more (-4\u00bd vs Clemson, bought \u00bd)",
+          "needs": "Florida State wins by 5 or more (-4½ vs Clemson, bought ½)",
           "odds": -117,
           "side": "h",
           "line": -4.5,
@@ -4570,7 +4575,7 @@
         {
           "type": "tot",
           "game": "FSU1031",
-          "needs": "Clemson-Florida State total under 52 (exactly 52 pushes; bought \u00bd)",
+          "needs": "Clemson-Florida State total under 52 (exactly 52 pushes; bought ½)",
           "odds": -120,
           "ou": "u",
           "line": 52.0,
@@ -4586,7 +4591,7 @@
         {
           "type": "sp",
           "game": "FSU1031",
-          "needs": "Florida State wins by 5 or more (-4\u00bd vs Clemson, bought \u00bd)",
+          "needs": "Florida State wins by 5 or more (-4½ vs Clemson, bought ½)",
           "odds": -117,
           "side": "h",
           "line": -4.5,
@@ -4602,7 +4607,7 @@
         {
           "type": "sp",
           "game": "DET1101",
-          "needs": "Vikings lose by 3 or fewer, or win (+3\u00bd at Lions)",
+          "needs": "Vikings lose by 3 or fewer, or win (+3½ at Lions)",
           "odds": null,
           "side": "a",
           "line": 3.5,
@@ -4611,7 +4616,7 @@
         {
           "type": "tot",
           "game": "DET1101",
-          "needs": "Vikings-Lions total over 45\u00bd",
+          "needs": "Vikings-Lions total over 45½",
           "odds": null,
           "ou": "o",
           "line": 45.5,
@@ -4627,7 +4632,7 @@
         {
           "type": "sp",
           "game": "CIN1101",
-          "needs": "Titans lose by 12 or fewer, or win (+12\u00bd vs Bengals)",
+          "needs": "Titans lose by 12 or fewer, or win (+12½ vs Bengals)",
           "odds": -110,
           "side": "a",
           "line": 12.5,
@@ -4636,7 +4641,7 @@
         {
           "type": "tot",
           "game": "CIN1101",
-          "needs": "Titans-Bengals total under 46\u00bd",
+          "needs": "Titans-Bengals total under 46½",
           "odds": -110,
           "ou": "u",
           "line": 46.5,
@@ -4668,7 +4673,7 @@
         {
           "type": "sp",
           "game": "PIT1101",
-          "needs": "Browns lose by 3 or fewer, or win (+3\u00bd at Steelers, bought \u00bd)",
+          "needs": "Browns lose by 3 or fewer, or win (+3½ at Steelers, bought ½)",
           "odds": -120,
           "side": "a",
           "line": 3.5,
@@ -4677,7 +4682,7 @@
         {
           "type": "sp",
           "game": "CIN1101",
-          "needs": "Titans lose by 12 or fewer, or win (+12\u00bd vs Bengals)",
+          "needs": "Titans lose by 12 or fewer, or win (+12½ vs Bengals)",
           "odds": -110,
           "side": "a",
           "line": 12.5,
@@ -4718,7 +4723,7 @@
         {
           "type": "sp",
           "game": "GSW1101",
-          "needs": "Clippers win, or lose by 1 (+1\u00bd at Warriors)",
+          "needs": "Clippers win, or lose by 1 (+1½ at Warriors)",
           "odds": -106,
           "side": "a",
           "line": 1.5,
@@ -4727,7 +4732,7 @@
         {
           "type": "tot",
           "game": "GSW1101",
-          "needs": "Clippers-Warriors total over 220\u00bd",
+          "needs": "Clippers-Warriors total over 220½",
           "odds": -107,
           "ou": "o",
           "line": 220.5,
@@ -4743,7 +4748,7 @@
         {
           "type": "sp",
           "game": "GSW1101",
-          "needs": "Clippers win, or lose by 1 (+1\u00bd at Warriors)",
+          "needs": "Clippers win, or lose by 1 (+1½ at Warriors)",
           "odds": -106,
           "side": "a",
           "line": 1.5,
@@ -4759,7 +4764,7 @@
         {
           "type": "sp",
           "game": "WSH1101",
-          "needs": "Commanders win by 6 or more (-5\u00bd vs Eagles)",
+          "needs": "Commanders win by 6 or more (-5½ vs Eagles)",
           "odds": -110,
           "side": "h",
           "line": -5.5,
@@ -4768,7 +4773,7 @@
         {
           "type": "tot",
           "game": "WSH1101",
-          "needs": "Eagles-Commanders total over 40\u00bd",
+          "needs": "Eagles-Commanders total over 40½",
           "odds": -105,
           "ou": "o",
           "line": 40.5,
@@ -4784,7 +4789,7 @@
         {
           "type": "tot",
           "game": "WSH1101",
-          "needs": "Eagles-Commanders total over 40\u00bd",
+          "needs": "Eagles-Commanders total over 40½",
           "odds": -105,
           "ou": "o",
           "line": 40.5,
@@ -4809,7 +4814,7 @@
         {
           "type": "tot",
           "game": "WSH1101",
-          "needs": "Eagles-Commanders total over 40\u00bd",
+          "needs": "Eagles-Commanders total over 40½",
           "odds": -105,
           "ou": "o",
           "line": 40.5,
@@ -4825,7 +4830,7 @@
         {
           "type": "sp",
           "game": "DEN1101",
-          "needs": "Chiefs win, or lose by 2 or fewer (live +2\u00bd at Broncos)",
+          "needs": "Chiefs win, or lose by 2 or fewer (live +2½ at Broncos)",
           "odds": null,
           "side": "a",
           "line": 2.5,
@@ -4841,7 +4846,7 @@
         {
           "type": "tot",
           "game": "WSH1101",
-          "needs": "Eagles-Commanders total over 40\u00bd",
+          "needs": "Eagles-Commanders total over 40½",
           "odds": -105,
           "ou": "o",
           "line": 40.5,
@@ -4866,7 +4871,7 @@
         {
           "type": "sp",
           "game": "UTAH1107",
-          "needs": "BYU wins, or loses by 4 or fewer (+4\u00bd at Utah)",
+          "needs": "BYU wins, or loses by 4 or fewer (+4½ at Utah)",
           "odds": null,
           "side": "a",
           "line": 4.5,
@@ -4875,7 +4880,7 @@
         {
           "type": "tot",
           "game": "UTAH1107",
-          "needs": "BYU-Utah total over 49\u00bd",
+          "needs": "BYU-Utah total over 49½",
           "odds": null,
           "ou": "o",
           "line": 49.5,
@@ -4900,7 +4905,7 @@
         {
           "type": "tot",
           "game": "UTAH1107",
-          "needs": "BYU-Utah total over 49\u00bd",
+          "needs": "BYU-Utah total over 49½",
           "odds": -110,
           "ou": "o",
           "line": 49.5,
@@ -4916,7 +4921,7 @@
         {
           "type": "sp",
           "game": "MIZ1107",
-          "needs": "Texas wins by 3 or more (-2\u00bd at Missouri)",
+          "needs": "Texas wins by 3 or more (-2½ at Missouri)",
           "odds": -111,
           "side": "a",
           "line": -2.5,
@@ -4925,7 +4930,7 @@
         {
           "type": "sp",
           "game": "UTAH1107",
-          "needs": "BYU wins, or loses by 3 or fewer (+3\u00bd at Utah)",
+          "needs": "BYU wins, or loses by 3 or fewer (+3½ at Utah)",
           "odds": -105,
           "side": "a",
           "line": 3.5,
@@ -5310,7 +5315,7 @@
         {
           "type": "nt",
           "game": "HIST_UNKNOWN_1011484694",
-          "needs": "Second parlay leg not visible in supplied history \u2014 awaiting ticket details",
+          "needs": "Second parlay leg not visible in supplied history — awaiting ticket details",
           "odds": null,
           "lab": "Unknown leg",
           "ntxt": "Selection not visible in supplied history",
@@ -5737,7 +5742,7 @@
         "graded_at": null,
         "source": "/workspace/videos/nov11-archive.mp4",
         "note": "To win corrected from $49.56 to $49.57 from a clear BetOnline frame. $33 + $49.57 = $82.57 returned. Settled Nov 9 PT (Oilers/Bills game date). BetOnline graded stamp may show 11/10 (server date ahead of PT).",
-        "review_note": "towin 49.56 \u2192 49.57 so the WON bookmaker override matches actual_return 82.57."
+        "review_note": "towin 49.56 → 49.57 so the WON bookmaker override matches actual_return 82.57."
       }
     },
     {
@@ -6207,7 +6212,7 @@
           "line": -3,
           "odds": -123,
           "lab": "OKST",
-          "needs": "Oklahoma State wins by 4 or more (-3 vs Texas Tech, bought \u00bd; win by exactly 3 = push)"
+          "needs": "Oklahoma State wins by 4 or more (-3 vs Texas Tech, bought ½; win by exactly 3 = push)"
         }
       ]
     },
@@ -6234,7 +6239,7 @@
           "line": -3.5,
           "odds": -105,
           "lab": "OKST",
-          "needs": "Oklahoma State wins by 4 or more (-3\u00bd vs Texas Tech)"
+          "needs": "Oklahoma State wins by 4 or more (-3½ vs Texas Tech)"
         }
       ]
     },
@@ -6270,7 +6275,7 @@
           "line": -14,
           "odds": -115,
           "lab": "OSU",
-          "needs": "Ohio State wins by 15 or more (-14 vs Northwestern, bought \u00bd; win by exactly 14 = push)"
+          "needs": "Ohio State wins by 15 or more (-14 vs Northwestern, bought ½; win by exactly 14 = push)"
         },
         {
           "type": "tot",
@@ -6332,7 +6337,7 @@
           "line": -2.5,
           "odds": -110,
           "lab": "ISU",
-          "needs": "Iowa State wins by 3 or more (-2\u00bd vs Cincinnati)"
+          "needs": "Iowa State wins by 3 or more (-2½ vs Cincinnati)"
         },
         {
           "type": "sp",
@@ -6359,7 +6364,7 @@
           "line": 1.5,
           "odds": -105,
           "lab": "WAKE",
-          "needs": "Wake Forest wins, or loses by 1 or fewer (+1\u00bd at SMU)"
+          "needs": "Wake Forest wins, or loses by 1 or fewer (+1½ at SMU)"
         }
       ]
     },
@@ -6487,7 +6492,7 @@
           "line": -16.5,
           "odds": -110,
           "lab": "UGA",
-          "needs": "Georgia wins by 17 or more (-16\u00bd vs Missouri)"
+          "needs": "Georgia wins by 17 or more (-16½ vs Missouri)"
         }
       ]
     },
@@ -6504,7 +6509,7 @@
           "line": -10.5,
           "odds": -105,
           "lab": "ORE",
-          "needs": "Oregon wins by 11 or more (-10\u00bd vs Michigan)"
+          "needs": "Oregon wins by 11 or more (-10½ vs Michigan)"
         },
         {
           "type": "sp",
@@ -6513,7 +6518,7 @@
           "line": -16.5,
           "odds": -110,
           "lab": "UGA",
-          "needs": "Georgia wins by 17 or more (-16\u00bd vs Missouri)"
+          "needs": "Georgia wins by 17 or more (-16½ vs Missouri)"
         }
       ],
       "accepted_date_pt": "2026-11-14"
@@ -6602,7 +6607,7 @@
           "line": 2.5,
           "odds": 105,
           "lab": "SDSU",
-          "needs": "San Diego State wins or loses by 2 or fewer (+2\u00bd vs Utah State)"
+          "needs": "San Diego State wins or loses by 2 or fewer (+2½ vs Utah State)"
         },
         {
           "type": "sp",
@@ -6620,7 +6625,7 @@
           "line": -3.5,
           "odds": -110,
           "lab": "OKST",
-          "needs": "Oklahoma State wins by 4 or more (-3\u00bd vs Texas Tech)"
+          "needs": "Oklahoma State wins by 4 or more (-3½ vs Texas Tech)"
         }
       ]
     },
@@ -6646,7 +6651,7 @@
           "line": -3.5,
           "odds": -110,
           "lab": "OKST",
-          "needs": "Oklahoma State wins by 4 or more (-3\u00bd vs Texas Tech)"
+          "needs": "Oklahoma State wins by 4 or more (-3½ vs Texas Tech)"
         }
       ]
     },
@@ -6663,7 +6668,7 @@
           "line": 2.5,
           "odds": 105,
           "lab": "SDSU",
-          "needs": "San Diego State wins or loses by 2 or fewer (+2\u00bd vs Utah State)"
+          "needs": "San Diego State wins or loses by 2 or fewer (+2½ vs Utah State)"
         },
         {
           "type": "sp",
@@ -6724,7 +6729,7 @@
           "line": 2.5,
           "odds": 105,
           "lab": "SDSU",
-          "needs": "San Diego State wins or loses by 2 or fewer (+2\u00bd vs Utah State)"
+          "needs": "San Diego State wins or loses by 2 or fewer (+2½ vs Utah State)"
         },
         {
           "type": "sp",
@@ -6768,7 +6773,7 @@
           "line": 2.5,
           "odds": 105,
           "lab": "SDSU",
-          "needs": "San Diego State wins or loses by 2 or fewer (+2\u00bd vs Utah State)"
+          "needs": "San Diego State wins or loses by 2 or fewer (+2½ vs Utah State)"
         },
         {
           "type": "sp",
@@ -6795,7 +6800,7 @@
           "line": 3.5,
           "odds": -105,
           "lab": "TTU",
-          "needs": "Texas Tech wins or loses by 3 or fewer (+3\u00bd at Oklahoma State)"
+          "needs": "Texas Tech wins or loses by 3 or fewer (+3½ at Oklahoma State)"
         },
         {
           "type": "tot",
@@ -6853,7 +6858,7 @@
           "line": -4.5,
           "odds": -108,
           "lab": "BAL",
-          "needs": "Baltimore Ravens win by 5 or more (-4\u00bd vs LA Chargers, Mon)"
+          "needs": "Baltimore Ravens win by 5 or more (-4½ vs LA Chargers, Mon)"
         },
         {
           "type": "sp",
@@ -6871,7 +6876,7 @@
           "line": 3.5,
           "odds": -113,
           "lab": "PIT",
-          "needs": "Pittsburgh Steelers win or lose by 3 or fewer (+3\u00bd at Cincinnati)"
+          "needs": "Pittsburgh Steelers win or lose by 3 or fewer (+3½ at Cincinnati)"
         }
       ]
     },
@@ -6897,7 +6902,7 @@
           "line": 3.5,
           "odds": -113,
           "lab": "PIT",
-          "needs": "Pittsburgh Steelers win or lose by 3 or fewer (+3\u00bd at Cincinnati)"
+          "needs": "Pittsburgh Steelers win or lose by 3 or fewer (+3½ at Cincinnati)"
         },
         {
           "type": "ml",
@@ -6931,7 +6936,7 @@
           "line": 3.5,
           "odds": -113,
           "lab": "PIT",
-          "needs": "Pittsburgh Steelers win or lose by 3 or fewer (+3\u00bd at Cincinnati)"
+          "needs": "Pittsburgh Steelers win or lose by 3 or fewer (+3½ at Cincinnati)"
         }
       ]
     },
@@ -7035,7 +7040,7 @@
           "line": -2.5,
           "odds": -115,
           "lab": "DET",
-          "needs": "Detroit Lions win by 3 or more (-2\u00bd vs New England, Munich)"
+          "needs": "Detroit Lions win by 3 or more (-2½ vs New England, Munich)"
         },
         {
           "type": "tot",
@@ -7096,7 +7101,7 @@
           "line": 10.5,
           "odds": -107,
           "lab": "TEN",
-          "needs": "Tennessee Titans win or lose by 10 or fewer (+10\u00bd vs Jacksonville)"
+          "needs": "Tennessee Titans win or lose by 10 or fewer (+10½ vs Jacksonville)"
         }
       ]
     },
@@ -7243,7 +7248,7 @@
           "line": -8.5,
           "odds": null,
           "lab": "BUF",
-          "needs": "Buffalo Bills win by 9 or more (-8\u00bd at NY Jets)"
+          "needs": "Buffalo Bills win by 9 or more (-8½ at NY Jets)"
         },
         {
           "type": "tot",
@@ -7270,7 +7275,7 @@
           "line": 7.5,
           "odds": -105,
           "lab": "NYJ",
-          "needs": "New York Jets win or lose by 7 or fewer (+7\u00bd vs Buffalo)"
+          "needs": "New York Jets win or lose by 7 or fewer (+7½ vs Buffalo)"
         },
         {
           "type": "sp",
@@ -7306,7 +7311,7 @@
           "line": 7.5,
           "odds": -105,
           "lab": "NYJ",
-          "needs": "New York Jets win or lose by 7 or fewer (+7\u00bd vs Buffalo)"
+          "needs": "New York Jets win or lose by 7 or fewer (+7½ vs Buffalo)"
         },
         {
           "type": "sp",
@@ -7351,7 +7356,7 @@
           "line": 7.5,
           "odds": -105,
           "lab": "NYJ",
-          "needs": "New York Jets win or lose by 7 or fewer (+7\u00bd vs Buffalo)"
+          "needs": "New York Jets win or lose by 7 or fewer (+7½ vs Buffalo)"
         }
       ]
     },
@@ -7369,7 +7374,7 @@
           "line": -9.5,
           "odds": null,
           "lab": "KC",
-          "needs": "Kansas City Chiefs win by 10 or more (-9\u00bd at Atlanta, live)"
+          "needs": "Kansas City Chiefs win by 10 or more (-9½ at Atlanta, live)"
         }
       ]
     },
@@ -7483,7 +7488,7 @@
           "line": 4.5,
           "odds": null,
           "lab": "PIT",
-          "needs": "Pittsburgh Steelers win or lose by 4 or fewer (+4\u00bd at Cincinnati)"
+          "needs": "Pittsburgh Steelers win or lose by 4 or fewer (+4½ at Cincinnati)"
         },
         {
           "type": "tot",
@@ -7560,7 +7565,7 @@
           "line": -4.5,
           "odds": null,
           "lab": "BAL",
-          "needs": "Baltimore Ravens win by 5 or more (-4\u00bd vs LA Chargers)"
+          "needs": "Baltimore Ravens win by 5 or more (-4½ vs LA Chargers)"
         },
         {
           "type": "tot",
@@ -7587,7 +7592,7 @@
           "line": -4.5,
           "odds": -110,
           "lab": "BAL",
-          "needs": "Baltimore Ravens win by 5 or more (-4\u00bd vs LA Chargers)"
+          "needs": "Baltimore Ravens win by 5 or more (-4½ vs LA Chargers)"
         },
         {
           "type": "tot",
@@ -7685,7 +7690,7 @@
           "line": -2.5,
           "odds": -120,
           "lab": "BUF",
-          "needs": "Buffalo wins by 3 or more (-2\u00bd vs Central Michigan)"
+          "needs": "Buffalo wins by 3 or more (-2½ vs Central Michigan)"
         },
         {
           "type": "tot",
@@ -7711,7 +7716,7 @@
           "line": -2.5,
           "odds": -120,
           "lab": "BUF",
-          "needs": "Buffalo wins by 3 or more (-2\u00bd vs Central Michigan)"
+          "needs": "Buffalo wins by 3 or more (-2½ vs Central Michigan)"
         }
       ]
     },
@@ -7745,7 +7750,7 @@
           "line": 46.5,
           "odds": -125,
           "lab": "O46.5",
-          "needs": "47 or more total points, Central Michigan + Buffalo (bought \u00bd point)"
+          "needs": "47 or more total points, Central Michigan + Buffalo (bought ½ point)"
         }
       ]
     },
@@ -7787,7 +7792,7 @@
           "line": 11.5,
           "odds": -110,
           "lab": "UTA",
-          "needs": "Utah Jazz lose by 11 or fewer, or win (+11\u00bd at LA Lakers)"
+          "needs": "Utah Jazz lose by 11 or fewer, or win (+11½ at LA Lakers)"
         }
       ]
     },
@@ -7804,7 +7809,7 @@
           "line": 7.5,
           "odds": -118,
           "lab": "SAC",
-          "needs": "Sacramento Kings lose by 7 or fewer, or win (+7\u00bd vs Phoenix, bought \u00bd point)"
+          "needs": "Sacramento Kings lose by 7 or fewer, or win (+7½ vs Phoenix, bought ½ point)"
         }
       ]
     },
@@ -7822,7 +7827,7 @@
           "line": -3.5,
           "odds": -115,
           "lab": "OSU",
-          "needs": "Ohio State wins by 4 or more (-3\u00bd at Nebraska)"
+          "needs": "Ohio State wins by 4 or more (-3½ at Nebraska)"
         },
         {
           "type": "sp",
@@ -7831,7 +7836,7 @@
           "line": -3.5,
           "odds": -111,
           "lab": "UCLA",
-          "needs": "UCLA wins by 4 or more (-3\u00bd at Michigan)"
+          "needs": "UCLA wins by 4 or more (-3½ at Michigan)"
         },
         {
           "type": "sp",
@@ -7858,7 +7863,7 @@
           "line": -3.5,
           "odds": -115,
           "lab": "OSU",
-          "needs": "Ohio State wins by 4 or more (-3\u00bd at Nebraska)"
+          "needs": "Ohio State wins by 4 or more (-3½ at Nebraska)"
         },
         {
           "type": "sp",
@@ -7867,7 +7872,7 @@
           "line": -3.5,
           "odds": -111,
           "lab": "UCLA",
-          "needs": "UCLA wins by 4 or more (-3\u00bd at Michigan)"
+          "needs": "UCLA wins by 4 or more (-3½ at Michigan)"
         }
       ]
     },
@@ -7885,7 +7890,7 @@
           "line": -4.5,
           "odds": -107,
           "lab": "BYU",
-          "needs": "BYU wins by 5 or more (-4\u00bd at Kansas)"
+          "needs": "BYU wins by 5 or more (-4½ at Kansas)"
         },
         {
           "type": "sp",
@@ -7894,7 +7899,7 @@
           "line": -3.5,
           "odds": -115,
           "lab": "OSU",
-          "needs": "Ohio State wins by 4 or more (-3\u00bd at Nebraska)"
+          "needs": "Ohio State wins by 4 or more (-3½ at Nebraska)"
         }
       ]
     },
@@ -7973,7 +7978,7 @@
           "line": -5.5,
           "odds": -100,
           "lab": "JAX",
-          "needs": "Jaguars win by 6 or more (-5\u00bd at New York Giants)"
+          "needs": "Jaguars win by 6 or more (-5½ at New York Giants)"
         }
       ]
     },
@@ -7991,7 +7996,7 @@
           "line": -10.5,
           "odds": -117,
           "lab": "LOU",
-          "needs": "Louisville wins by 11 or more (-10\u00bd vs Pittsburgh)"
+          "needs": "Louisville wins by 11 or more (-10½ vs Pittsburgh)"
         },
         {
           "type": "sp",
@@ -8000,7 +8005,7 @@
           "line": -6.5,
           "odds": -110,
           "lab": "UNLV",
-          "needs": "UNLV wins by 7 or more (-6\u00bd at San Jose State)"
+          "needs": "UNLV wins by 7 or more (-6½ at San Jose State)"
         }
       ]
     },
@@ -8018,7 +8023,7 @@
           "line": -10.5,
           "odds": -117,
           "lab": "LOU",
-          "needs": "Louisville wins by 11 or more (-10\u00bd vs Pittsburgh)"
+          "needs": "Louisville wins by 11 or more (-10½ vs Pittsburgh)"
         },
         {
           "type": "sp",
@@ -8027,7 +8032,7 @@
           "line": -6.5,
           "odds": -110,
           "lab": "UNLV",
-          "needs": "UNLV wins by 7 or more (-6\u00bd at San Jose State)"
+          "needs": "UNLV wins by 7 or more (-6½ at San Jose State)"
         }
       ]
     },
@@ -8045,7 +8050,7 @@
           "line": 17.5,
           "odds": -110,
           "lab": "MD",
-          "needs": "Maryland wins, or loses by 17 or fewer (+17\u00bd at USC)"
+          "needs": "Maryland wins, or loses by 17 or fewer (+17½ at USC)"
         },
         {
           "type": "sp",
@@ -8054,7 +8059,7 @@
           "line": -13.5,
           "odds": -115,
           "lab": "TXST",
-          "needs": "Texas State wins by 14 or more (-13\u00bd vs Washington State, bought \u00bd)"
+          "needs": "Texas State wins by 14 or more (-13½ vs Washington State, bought ½)"
         }
       ]
     },
@@ -8071,7 +8076,7 @@
           "line": -6.5,
           "odds": -120,
           "lab": "ORST",
-          "needs": "Oregon State wins by 7 or more (-6\u00bd vs Utah State)"
+          "needs": "Oregon State wins by 7 or more (-6½ vs Utah State)"
         },
         {
           "type": "sp",
@@ -8089,7 +8094,7 @@
           "line": -2.5,
           "odds": -124,
           "lab": "OKST",
-          "needs": "Oklahoma State wins by 3 or more (-2\u00bd at Arizona State, bought \u00bd)"
+          "needs": "Oklahoma State wins by 3 or more (-2½ at Arizona State, bought ½)"
         }
       ]
     },
@@ -8106,7 +8111,7 @@
           "line": -2.5,
           "odds": -124,
           "lab": "OKST",
-          "needs": "Oklahoma State wins by 3 or more (-2\u00bd at Arizona State, bought \u00bd)"
+          "needs": "Oklahoma State wins by 3 or more (-2½ at Arizona State, bought ½)"
         },
         {
           "type": "sp",
@@ -8132,7 +8137,7 @@
           "line": -2.5,
           "odds": -124,
           "lab": "OKST",
-          "needs": "Oklahoma State wins by 3 or more (-2\u00bd at Arizona State, bought \u00bd)"
+          "needs": "Oklahoma State wins by 3 or more (-2½ at Arizona State, bought ½)"
         },
         {
           "type": "sp",
@@ -8158,7 +8163,7 @@
           "line": -2.5,
           "odds": -124,
           "lab": "OKST",
-          "needs": "Oklahoma State wins by 3 or more (-2\u00bd at Arizona State, bought \u00bd)"
+          "needs": "Oklahoma State wins by 3 or more (-2½ at Arizona State, bought ½)"
         }
       ]
     },
@@ -8209,7 +8214,7 @@
           "line": 3.5,
           "odds": -128,
           "lab": "NYJ",
-          "needs": "New York Jets win, or lose by 3 or fewer (+3\u00bd at Chargers, bought \u00bd)"
+          "needs": "New York Jets win, or lose by 3 or fewer (+3½ at Chargers, bought ½)"
         }
       ]
     },
@@ -8226,7 +8231,7 @@
           "line": -3,
           "odds": -127,
           "lab": "SF",
-          "needs": "San Francisco 49ers win by 4 or more (-3 vs Minnesota, Mexico City, bought \u00bd; win by exactly 3 = push)"
+          "needs": "San Francisco 49ers win by 4 or more (-3 vs Minnesota, Mexico City, bought ½; win by exactly 3 = push)"
         },
         {
           "type": "sp",
@@ -8235,7 +8240,7 @@
           "line": 3.5,
           "odds": -128,
           "lab": "NYJ",
-          "needs": "New York Jets win, or lose by 3 or fewer (+3\u00bd at Chargers, bought \u00bd)"
+          "needs": "New York Jets win, or lose by 3 or fewer (+3½ at Chargers, bought ½)"
         },
         {
           "type": "tot",
@@ -8244,7 +8249,7 @@
           "line": 54.5,
           "odds": -117,
           "lab": "O54.5",
-          "needs": "55 or more total points, Tennessee + Dallas (bought \u00bd)"
+          "needs": "55 or more total points, Tennessee + Dallas (bought ½)"
         }
       ]
     },
@@ -8336,7 +8341,7 @@
           "line": -7.5,
           "odds": null,
           "lab": "DAL",
-          "needs": "Dallas Cowboys win by 8 or more (-7\u00bd vs Tennessee)"
+          "needs": "Dallas Cowboys win by 8 or more (-7½ vs Tennessee)"
         },
         {
           "type": "tot",
@@ -8363,7 +8368,7 @@
           "line": 3.5,
           "odds": null,
           "lab": "NYJ",
-          "needs": "New York Jets win, or lose by 3 or fewer (+3\u00bd at Chargers)"
+          "needs": "New York Jets win, or lose by 3 or fewer (+3½ at Chargers)"
         }
       ]
     },
@@ -8380,7 +8385,7 @@
           "line": -7.5,
           "odds": null,
           "lab": "DAL",
-          "needs": "Dallas Cowboys win by 8 or more (-7\u00bd vs Tennessee)"
+          "needs": "Dallas Cowboys win by 8 or more (-7½ vs Tennessee)"
         },
         {
           "type": "tot",
@@ -8426,7 +8431,7 @@
           "line": -5.5,
           "odds": -122,
           "lab": "JAX",
-          "needs": "Jaguars win by 6 or more (-5\u00bd at New York Giants, bought \u00bd)"
+          "needs": "Jaguars win by 6 or more (-5½ at New York Giants, bought ½)"
         },
         {
           "type": "tot",
@@ -8452,7 +8457,7 @@
           "line": 44,
           "odds": -125,
           "lab": "U44",
-          "needs": "43 or fewer total points, Jets + Chargers (bought \u00bd; exactly 44 pushes)"
+          "needs": "43 or fewer total points, Jets + Chargers (bought ½; exactly 44 pushes)"
         }
       ]
     },
@@ -8469,7 +8474,7 @@
           "line": 41,
           "odds": -120,
           "lab": "O41",
-          "needs": "42 or more total points, Raiders + Broncos (bought \u00bd; exactly 41 pushes)"
+          "needs": "42 or more total points, Raiders + Broncos (bought ½; exactly 41 pushes)"
         },
         {
           "type": "sp",
@@ -8496,7 +8501,7 @@
           "line": -11.5,
           "odds": -114,
           "lab": "DEN",
-          "needs": "Broncos win by 12 or more (-11\u00bd vs Raiders)"
+          "needs": "Broncos win by 12 or more (-11½ vs Raiders)"
         },
         {
           "type": "tot",
@@ -8522,7 +8527,7 @@
           "lab": "Cousins 299+ yds",
           "needs": "Kirk Cousins (MIN) 299 or more passing yards",
           "nres": "LOST",
-          "ntxt": "Cousins threw for 235 yards (needed 299+; SF 35\u201310 MIN); graded LOST"
+          "ntxt": "Cousins threw for 235 yards (needed 299+; SF 35–10 MIN); graded LOST"
         },
         {
           "type": "nt",
@@ -8531,7 +8536,7 @@
           "lab": "Cousins 2+ TD",
           "needs": "Kirk Cousins (MIN) 2 or more passing touchdowns",
           "nres": "LOST",
-          "ntxt": "Cousins threw 0 passing TDs (needed 2+; SF 35\u201310 MIN); graded LOST"
+          "ntxt": "Cousins threw 0 passing TDs (needed 2+; SF 35–10 MIN); graded LOST"
         },
         {
           "type": "nt",
@@ -8540,7 +8545,7 @@
           "lab": "Purdy 307+ yds",
           "needs": "Brock Purdy (SF) 307 or more passing yards",
           "nres": "LOST",
-          "ntxt": "Purdy threw for 255 yards (needed 307+; SF 35\u201310 MIN); graded LOST"
+          "ntxt": "Purdy threw for 255 yards (needed 307+; SF 35–10 MIN); graded LOST"
         },
         {
           "type": "nt",
@@ -8549,7 +8554,7 @@
           "lab": "Purdy 2+ TD",
           "needs": "Brock Purdy (SF) 2 or more passing touchdowns",
           "nres": "WON",
-          "ntxt": "Purdy threw 3 passing TDs (SF 35\u201310 MIN); graded WON"
+          "ntxt": "Purdy threw 3 passing TDs (SF 35–10 MIN); graded WON"
         },
         {
           "type": "nt",
@@ -8558,7 +8563,7 @@
           "lab": "CMC 1+ TD",
           "needs": "Christian McCaffrey (SF) 1 or more touchdowns",
           "nres": "WON",
-          "ntxt": "McCaffrey scored 1 rushing TD (SF 35\u201310 MIN); graded WON"
+          "ntxt": "McCaffrey scored 1 rushing TD (SF 35–10 MIN); graded WON"
         }
       ],
       "settled": "2026-11-22"
@@ -8576,7 +8581,7 @@
           "lab": "CMC 1+ TD",
           "needs": "Christian McCaffrey (SF) 1 or more touchdowns",
           "nres": "WON",
-          "ntxt": "McCaffrey scored 1 rushing TD (SF 35\u201310 MIN); graded WON"
+          "ntxt": "McCaffrey scored 1 rushing TD (SF 35–10 MIN); graded WON"
         }
       ],
       "settled": "2026-11-22"
@@ -8594,7 +8599,7 @@
           "lab": "Cousins 299+ yds",
           "needs": "Kirk Cousins (MIN) 299 or more passing yards",
           "nres": "LOST",
-          "ntxt": "Cousins threw for 235 yards (needed 299+; SF 35\u201310 MIN); graded LOST"
+          "ntxt": "Cousins threw for 235 yards (needed 299+; SF 35–10 MIN); graded LOST"
         },
         {
           "type": "nt",
@@ -8603,7 +8608,7 @@
           "lab": "Cousins 2+ TD",
           "needs": "Kirk Cousins (MIN) 2 or more passing touchdowns",
           "nres": "LOST",
-          "ntxt": "Cousins threw 0 passing TDs (needed 2+; SF 35\u201310 MIN); graded LOST"
+          "ntxt": "Cousins threw 0 passing TDs (needed 2+; SF 35–10 MIN); graded LOST"
         },
         {
           "type": "nt",
@@ -8612,7 +8617,7 @@
           "lab": "Purdy 307+ yds",
           "needs": "Brock Purdy (SF) 307 or more passing yards",
           "nres": "LOST",
-          "ntxt": "Purdy threw for 255 yards (needed 307+; SF 35\u201310 MIN); graded LOST"
+          "ntxt": "Purdy threw for 255 yards (needed 307+; SF 35–10 MIN); graded LOST"
         },
         {
           "type": "nt",
@@ -8621,7 +8626,7 @@
           "lab": "Purdy 2+ TD",
           "needs": "Brock Purdy (SF) 2 or more passing touchdowns",
           "nres": "WON",
-          "ntxt": "Purdy threw 3 passing TDs (SF 35\u201310 MIN); graded WON"
+          "ntxt": "Purdy threw 3 passing TDs (SF 35–10 MIN); graded WON"
         },
         {
           "type": "nt",
@@ -8630,7 +8635,7 @@
           "lab": "CMC 1+ TD",
           "needs": "Christian McCaffrey (SF) 1 or more touchdowns",
           "nres": "WON",
-          "ntxt": "McCaffrey scored 1 rushing TD (SF 35\u201310 MIN); graded WON"
+          "ntxt": "McCaffrey scored 1 rushing TD (SF 35–10 MIN); graded WON"
         }
       ],
       "settled": "2026-11-22"
@@ -8747,7 +8752,7 @@
           "line": 4.5,
           "odds": null,
           "lab": "MIN",
-          "needs": "Minnesota Vikings win, or lose by 4 or fewer (+4\u00bd at 49ers, Mexico City)"
+          "needs": "Minnesota Vikings win, or lose by 4 or fewer (+4½ at 49ers, Mexico City)"
         },
         {
           "type": "tot",
@@ -8756,7 +8761,7 @@
           "line": 44.5,
           "odds": null,
           "lab": "O44.5",
-          "needs": "45 or more total points, Vikings + 49ers (over 44\u00bd)"
+          "needs": "45 or more total points, Vikings + 49ers (over 44½)"
         }
       ]
     },
@@ -8773,7 +8778,7 @@
           "line": -5.5,
           "odds": -125,
           "lab": "CIN",
-          "needs": "Cincinnati Bengals win by 6 or more (-5\u00bd at Washington, bought \u00bd)"
+          "needs": "Cincinnati Bengals win by 6 or more (-5½ at Washington, bought ½)"
         }
       ]
     },
@@ -8790,7 +8795,7 @@
           "line": -6.5,
           "odds": null,
           "lab": "CIN",
-          "needs": "Cincinnati Bengals win by 7 or more (-6\u00bd at Washington)"
+          "needs": "Cincinnati Bengals win by 7 or more (-6½ at Washington)"
         },
         {
           "type": "tot",
@@ -8799,7 +8804,7 @@
           "line": 54.5,
           "odds": null,
           "lab": "O54.5",
-          "needs": "55 or more total points, Bengals + Commanders (over 54\u00bd)"
+          "needs": "55 or more total points, Bengals + Commanders (over 54½)"
         }
       ]
     },
@@ -8817,7 +8822,7 @@
           "line": -3,
           "odds": -131,
           "lab": "PHI",
-          "needs": "Philadelphia 76ers win by 4 or more (-3 vs Portland, bought \u00bd; win by exactly 3 = push)"
+          "needs": "Philadelphia 76ers win by 4 or more (-3 vs Portland, bought ½; win by exactly 3 = push)"
         },
         {
           "type": "sp",
@@ -8826,7 +8831,7 @@
           "line": -11,
           "odds": -126,
           "lab": "MIN",
-          "needs": "Minnesota Timberwolves win by 12 or more (-11 vs Brooklyn, bought \u00bd; win by exactly 11 = push)"
+          "needs": "Minnesota Timberwolves win by 12 or more (-11 vs Brooklyn, bought ½; win by exactly 11 = push)"
         }
       ]
     },
@@ -8879,7 +8884,7 @@
           "line": 54.5,
           "odds": null,
           "lab": "U54.5",
-          "needs": "54 or fewer total points, Bengals + Commanders (under 54\u00bd)"
+          "needs": "54 or fewer total points, Bengals + Commanders (under 54½)"
         }
       ]
     },
@@ -8959,7 +8964,7 @@
           "line": 2.5,
           "odds": -142,
           "lab": "GB",
-          "needs": "Green Bay Phoenix win, or lose by 2 or fewer (+2\u00bd at Kansas City, bought 1\u00bd)"
+          "needs": "Green Bay Phoenix win, or lose by 2 or fewer (+2½ at Kansas City, bought 1½)"
         }
       ]
     },
@@ -9011,7 +9016,7 @@
           "line": -13.5,
           "odds": -113,
           "lab": "TNTC",
-          "needs": "Tennessee Tech Golden Eagles win by 14 or more (-13\u00bd vs West Georgia)"
+          "needs": "Tennessee Tech Golden Eagles win by 14 or more (-13½ vs West Georgia)"
         },
         {
           "type": "sp",
@@ -9020,7 +9025,7 @@
           "line": 3.5,
           "odds": -110,
           "lab": "PFW",
-          "needs": "Purdue Fort Wayne Mastodons win, or lose by 3 or fewer (+3\u00bd at Southeast Missouri State)"
+          "needs": "Purdue Fort Wayne Mastodons win, or lose by 3 or fewer (+3½ at Southeast Missouri State)"
         }
       ]
     },
@@ -9037,7 +9042,7 @@
           "line": -1.5,
           "odds": -110,
           "lab": "ALA",
-          "needs": "Alabama Crimson Tide win by 2 or more (-1\u00bd vs Baylor, Players Era, Las Vegas)"
+          "needs": "Alabama Crimson Tide win by 2 or more (-1½ vs Baylor, Players Era, Las Vegas)"
         },
         {
           "type": "sp",
@@ -9046,7 +9051,7 @@
           "line": -10.5,
           "odds": -115,
           "lab": "SJU",
-          "needs": "St. John's Red Storm win by 11 or more (-10\u00bd vs Oregon, Players Era, Las Vegas)"
+          "needs": "St. John's Red Storm win by 11 or more (-10½ vs Oregon, Players Era, Las Vegas)"
         }
       ]
     },
@@ -9072,7 +9077,7 @@
           "line": 153.5,
           "odds": -110,
           "lab": "U153.5",
-          "needs": "153 or fewer total points, Texas Tech + Louisville (under 153\u00bd)"
+          "needs": "153 or fewer total points, Texas Tech + Louisville (under 153½)"
         }
       ]
     },
@@ -9116,7 +9121,7 @@
           "line": 178.5,
           "odds": -110,
           "lab": "U178.5",
-          "needs": "178 or fewer total points, Arkansas State + Florida International (under 178\u00bd)"
+          "needs": "178 or fewer total points, Arkansas State + Florida International (under 178½)"
         }
       ]
     },
@@ -9176,7 +9181,7 @@
           "line": -10.5,
           "odds": -110,
           "lab": "USC",
-          "needs": "USC Trojans win by 11 or more (-10\u00bd vs South Carolina, neutral court)"
+          "needs": "USC Trojans win by 11 or more (-10½ vs South Carolina, neutral court)"
         },
         {
           "type": "sp",
@@ -9203,7 +9208,7 @@
           "line": -9.5,
           "odds": -131,
           "lab": "USC",
-          "needs": "USC Trojans win by 10 or more (-9\u00bd vs South Carolina, neutral court, bought 1)"
+          "needs": "USC Trojans win by 10 or more (-9½ vs South Carolina, neutral court, bought 1)"
         },
         {
           "type": "sp",
@@ -9212,7 +9217,7 @@
           "line": -3.5,
           "odds": -122,
           "lab": "MEM",
-          "needs": "Memphis Tigers win by 4 or more (-3\u00bd vs Penn State, Battle 4 Atlantis, Nassau, bought \u00bd)"
+          "needs": "Memphis Tigers win by 4 or more (-3½ vs Penn State, Battle 4 Atlantis, Nassau, bought ½)"
         }
       ]
     },
@@ -9238,7 +9243,7 @@
           "line": 56.5,
           "odds": null,
           "lab": "U56.5",
-          "needs": "56 or fewer total points, Bears + Lions (under 56\u00bd)"
+          "needs": "56 or fewer total points, Bears + Lions (under 56½)"
         }
       ]
     },
@@ -9282,7 +9287,7 @@
           "line": -4.5,
           "odds": null,
           "lab": "CMU",
-          "needs": "Central Michigan win by 5 or more (-4\u00bd at Ball State)"
+          "needs": "Central Michigan win by 5 or more (-4½ at Ball State)"
         },
         {
           "type": "tot",
@@ -9291,7 +9296,7 @@
           "line": 50.5,
           "odds": null,
           "lab": "O50.5",
-          "needs": "51 or more total points, Central Michigan + Ball State (over 50\u00bd)"
+          "needs": "51 or more total points, Central Michigan + Ball State (over 50½)"
         },
         {
           "type": "tot",
@@ -9300,7 +9305,7 @@
           "line": 53.5,
           "odds": null,
           "lab": "U53.5",
-          "needs": "53 or fewer total points, Navy + Charlotte (under 53\u00bd)"
+          "needs": "53 or fewer total points, Navy + Charlotte (under 53½)"
         },
         {
           "type": "sp",
@@ -9309,7 +9314,7 @@
           "line": -16.5,
           "odds": null,
           "lab": "NAVY",
-          "needs": "Navy win by 17 or more (-16\u00bd at Charlotte)"
+          "needs": "Navy win by 17 or more (-16½ at Charlotte)"
         },
         {
           "type": "sp",
@@ -9318,7 +9323,7 @@
           "line": 24.5,
           "odds": null,
           "lab": "SYR",
-          "needs": "Syracuse win, or lose by 24 or fewer (+24\u00bd vs Notre Dame)"
+          "needs": "Syracuse win, or lose by 24 or fewer (+24½ vs Notre Dame)"
         },
         {
           "type": "tot",
@@ -9327,7 +9332,7 @@
           "line": 53.5,
           "odds": null,
           "lab": "O53.5",
-          "needs": "54 or more total points, Notre Dame + Syracuse (over 53\u00bd)"
+          "needs": "54 or more total points, Notre Dame + Syracuse (over 53½)"
         }
       ],
       "accepted_date_pt": "2026-11-28"
@@ -9345,7 +9350,7 @@
           "line": 53.5,
           "odds": null,
           "lab": "U53.5",
-          "needs": "53 or fewer total points, Navy + Charlotte (under 53\u00bd)"
+          "needs": "53 or fewer total points, Navy + Charlotte (under 53½)"
         },
         {
           "type": "sp",
@@ -9354,7 +9359,7 @@
           "line": -16.5,
           "odds": null,
           "lab": "NAVY",
-          "needs": "Navy win by 17 or more (-16\u00bd at Charlotte)"
+          "needs": "Navy win by 17 or more (-16½ at Charlotte)"
         },
         {
           "type": "tot",
@@ -9363,7 +9368,7 @@
           "line": 54.5,
           "odds": null,
           "lab": "U54.5",
-          "needs": "54 or fewer total points, Boston College + Miami (under 54\u00bd)"
+          "needs": "54 or fewer total points, Boston College + Miami (under 54½)"
         },
         {
           "type": "sp",
@@ -9372,7 +9377,7 @@
           "line": -23.5,
           "odds": null,
           "lab": "MIA",
-          "needs": "Miami win by 24 or more (-23\u00bd vs Boston College)"
+          "needs": "Miami win by 24 or more (-23½ vs Boston College)"
         }
       ],
       "accepted_date_pt": "2026-11-28"
@@ -9417,7 +9422,7 @@
           "line": -4.5,
           "odds": -114,
           "lab": "USC",
-          "needs": "USC win by 5 or more (-4\u00bd at UCLA)"
+          "needs": "USC win by 5 or more (-4½ at UCLA)"
         },
         {
           "type": "sp",
@@ -9426,7 +9431,7 @@
           "line": 2.5,
           "odds": -110,
           "lab": "UCF",
-          "needs": "UCF win, or lose by 2 or fewer (+2\u00bd at Colorado)"
+          "needs": "UCF win, or lose by 2 or fewer (+2½ at Colorado)"
         }
       ],
       "accepted_date_pt": "2026-11-28"
@@ -9453,7 +9458,7 @@
           "line": -16.5,
           "odds": -110,
           "lab": "NAVY",
-          "needs": "Navy win by 17 or more (-16\u00bd at Charlotte)"
+          "needs": "Navy win by 17 or more (-16½ at Charlotte)"
         },
         {
           "type": "sp",
@@ -9462,7 +9467,7 @@
           "line": 25.5,
           "odds": -110,
           "lab": "SYR",
-          "needs": "Syracuse win, or lose by 25 or fewer (+25\u00bd vs Notre Dame)"
+          "needs": "Syracuse win, or lose by 25 or fewer (+25½ vs Notre Dame)"
         }
       ],
       "accepted_date_pt": "2026-11-28"
@@ -9488,7 +9493,7 @@
           "line": -16,
           "odds": -120,
           "lab": "NAVY",
-          "needs": "Navy win by 17 or more (-16 at Charlotte, bought \u00bd; win by exactly 16 = push)"
+          "needs": "Navy win by 17 or more (-16 at Charlotte, bought ½; win by exactly 16 = push)"
         },
         {
           "type": "sp",
@@ -9497,7 +9502,7 @@
           "line": -2.5,
           "odds": -120,
           "lab": "LOU",
-          "needs": "Louisville win by 3 or more (-2\u00bd at Kentucky, bought \u00bd)"
+          "needs": "Louisville win by 3 or more (-2½ at Kentucky, bought ½)"
         }
       ],
       "accepted_date_pt": "2026-11-28"
@@ -9515,7 +9520,7 @@
           "line": -24.5,
           "odds": -117,
           "lab": "MIA",
-          "needs": "Miami win by 25 or more (-24\u00bd vs Boston College, bought \u00bd)"
+          "needs": "Miami win by 25 or more (-24½ vs Boston College, bought ½)"
         },
         {
           "type": "ml",
@@ -9541,7 +9546,7 @@
           "line": -2.5,
           "odds": -120,
           "lab": "LOU",
-          "needs": "Louisville win by 3 or more (-2\u00bd at Kentucky, bought \u00bd)"
+          "needs": "Louisville win by 3 or more (-2½ at Kentucky, bought ½)"
         },
         {
           "type": "ml",
@@ -9567,7 +9572,7 @@
           "line": -8.5,
           "odds": -128,
           "lab": "TTU",
-          "needs": "Texas Tech Red Raiders win by 9 or more (-8\u00bd vs San Diego State, Players Era final, Las Vegas, bought \u00bd)"
+          "needs": "Texas Tech Red Raiders win by 9 or more (-8½ vs San Diego State, Players Era final, Las Vegas, bought ½)"
         }
       ]
     },
@@ -9593,7 +9598,7 @@
           "line": -9.5,
           "odds": -115,
           "lab": "TEX",
-          "needs": "Texas win by 10 or more (-9\u00bd at Texas A&M, bought \u00bd)"
+          "needs": "Texas win by 10 or more (-9½ at Texas A&M, bought ½)"
         }
       ]
     },
@@ -9618,7 +9623,7 @@
           "line": 39.5,
           "odds": null,
           "lab": "U39.5",
-          "needs": "39 or fewer total points, Texas + Texas A&M (under 39\u00bd)"
+          "needs": "39 or fewer total points, Texas + Texas A&M (under 39½)"
         }
       ]
     },
@@ -9635,7 +9640,7 @@
           "line": -3.5,
           "odds": -113,
           "lab": "IOWA",
-          "needs": "Iowa win by 4 or more (-3\u00bd vs Nebraska)"
+          "needs": "Iowa win by 4 or more (-3½ vs Nebraska)"
         },
         {
           "type": "sp",
@@ -9644,7 +9649,7 @@
           "line": -6.5,
           "odds": -136,
           "lab": "BUFF",
-          "needs": "Buffalo win by 7 or more (-6\u00bd at Akron, bought 1)"
+          "needs": "Buffalo win by 7 or more (-6½ at Akron, bought 1)"
         }
       ],
       "accepted_date_pt": "2026-11-27"
@@ -9662,7 +9667,7 @@
           "line": -17.5,
           "odds": -107,
           "lab": "MISS",
-          "needs": "Ole Miss win by 18 or more (-17\u00bd vs Mississippi State)"
+          "needs": "Ole Miss win by 18 or more (-17½ vs Mississippi State)"
         },
         {
           "type": "sp",
@@ -9671,7 +9676,7 @@
           "line": -3.5,
           "odds": -113,
           "lab": "IOWA",
-          "needs": "Iowa win by 4 or more (-3\u00bd vs Nebraska)"
+          "needs": "Iowa win by 4 or more (-3½ vs Nebraska)"
         }
       ],
       "accepted_date_pt": "2026-11-27"
@@ -9689,7 +9694,7 @@
           "line": -17.5,
           "odds": -107,
           "lab": "MISS",
-          "needs": "Ole Miss win by 18 or more (-17\u00bd vs Mississippi State)"
+          "needs": "Ole Miss win by 18 or more (-17½ vs Mississippi State)"
         }
       ],
       "accepted_date_pt": "2026-11-27"
@@ -9707,7 +9712,7 @@
           "line": -4.5,
           "odds": -112,
           "lab": "DEN",
-          "needs": "Denver Broncos win by 5 or more (-4\u00bd at Pittsburgh)"
+          "needs": "Denver Broncos win by 5 or more (-4½ at Pittsburgh)"
         }
       ],
       "accepted_date_pt": "2026-11-27"
@@ -9725,7 +9730,7 @@
           "line": 2.5,
           "odds": null,
           "lab": "KC",
-          "needs": "Kansas City Chiefs win, or lose by 2 or fewer (+2\u00bd at Buffalo, live)"
+          "needs": "Kansas City Chiefs win, or lose by 2 or fewer (+2½ at Buffalo, live)"
         }
       ]
     },
@@ -9751,7 +9756,7 @@
           "line": 57,
           "odds": -122,
           "lab": "U57",
-          "needs": "56 or fewer total points, Bears + Lions (under 57, bought \u00bd; exactly 57 pushes)"
+          "needs": "56 or fewer total points, Bears + Lions (under 57, bought ½; exactly 57 pushes)"
         }
       ],
       "accepted_date_pt": "2026-11-26"
@@ -9769,7 +9774,7 @@
           "line": 1.5,
           "odds": null,
           "lab": "DET",
-          "needs": "Detroit Lions win, or lose by 1 or fewer (+1\u00bd vs Chicago)"
+          "needs": "Detroit Lions win, or lose by 1 or fewer (+1½ vs Chicago)"
         },
         {
           "type": "tot",
@@ -9778,7 +9783,7 @@
           "line": 56.5,
           "odds": null,
           "lab": "U56.5",
-          "needs": "56 or fewer total points, Bears + Lions (under 56\u00bd)"
+          "needs": "56 or fewer total points, Bears + Lions (under 56½)"
         }
       ],
       "accepted_date_pt": "2026-11-26"
@@ -9805,7 +9810,7 @@
           "line": -7,
           "odds": -120,
           "lab": "BUFF",
-          "needs": "Buffalo win by 8 or more (-7 at Akron, bought \u00bd; win by exactly 7 = push)"
+          "needs": "Buffalo win by 8 or more (-7 at Akron, bought ½; win by exactly 7 = push)"
         }
       ],
       "accepted_date_pt": "2026-11-26"
@@ -9859,7 +9864,7 @@
           "line": -37.5,
           "odds": -110,
           "lab": "UGA",
-          "needs": "Georgia win by 38 or more (-37\u00bd vs Georgia Tech)"
+          "needs": "Georgia win by 38 or more (-37½ vs Georgia Tech)"
         },
         {
           "type": "sp",
@@ -9904,7 +9909,7 @@
           "line": 59.5,
           "odds": -115,
           "lab": "O59.5",
-          "needs": "60 or more total points, SMU + Stanford (over 59\u00bd)"
+          "needs": "60 or more total points, SMU + Stanford (over 59½)"
         },
         {
           "type": "sp",
@@ -9913,7 +9918,7 @@
           "line": -5.5,
           "odds": -111,
           "lab": "NIU",
-          "needs": "Northern Illinois win by 6 or more (-5\u00bd vs UTEP)"
+          "needs": "Northern Illinois win by 6 or more (-5½ vs UTEP)"
         }
       ],
       "accepted_date_pt": "2026-11-28"
@@ -9985,7 +9990,7 @@
           "line": -5.5,
           "odds": -105,
           "lab": "NYG",
-          "needs": "New York Giants win by 6 or more (-5\u00bd at Indianapolis)"
+          "needs": "New York Giants win by 6 or more (-5½ at Indianapolis)"
         },
         {
           "type": "sp",
@@ -9994,7 +9999,7 @@
           "line": 1.5,
           "odds": -110,
           "lab": "SF",
-          "needs": "San Francisco 49ers win, or lose by exactly 1 = push (+1\u00bd vs Seattle)"
+          "needs": "San Francisco 49ers win, or lose by exactly 1 = push (+1½ vs Seattle)"
         }
       ]
     },
@@ -10011,7 +10016,7 @@
           "line": 1.5,
           "odds": -110,
           "lab": "SF",
-          "needs": "San Francisco 49ers win, or lose by exactly 1 = push (+1\u00bd vs Seattle)"
+          "needs": "San Francisco 49ers win, or lose by exactly 1 = push (+1½ vs Seattle)"
         }
       ]
     },
@@ -10028,7 +10033,7 @@
           "line": 52.5,
           "odds": null,
           "lab": "U52.5",
-          "needs": "52 or fewer total points, Auburn + Alabama (under 52\u00bd)"
+          "needs": "52 or fewer total points, Auburn + Alabama (under 52½)"
         },
         {
           "type": "sp",
@@ -10037,7 +10042,7 @@
           "line": -12.5,
           "odds": null,
           "lab": "ALA",
-          "needs": "Alabama win by 13 or more (-12\u00bd vs Auburn)"
+          "needs": "Alabama win by 13 or more (-12½ vs Auburn)"
         },
         {
           "type": "tot",
@@ -10046,7 +10051,7 @@
           "line": 51.5,
           "odds": null,
           "lab": "U51.5",
-          "needs": "51 or fewer total points, Washington + Oregon (under 51\u00bd)"
+          "needs": "51 or fewer total points, Washington + Oregon (under 51½)"
         },
         {
           "type": "sp",
@@ -10055,7 +10060,7 @@
           "line": -12.5,
           "odds": null,
           "lab": "ORE",
-          "needs": "Oregon win by 13 or more (-12\u00bd vs Washington)"
+          "needs": "Oregon win by 13 or more (-12½ vs Washington)"
         }
       ]
     },
@@ -10081,7 +10086,7 @@
           "line": -13.5,
           "odds": -115,
           "lab": "ORE",
-          "needs": "Oregon win by 14 or more (-13\u00bd vs Washington)"
+          "needs": "Oregon win by 14 or more (-13½ vs Washington)"
         }
       ],
       "accepted_date_pt": "2026-11-28"
@@ -10108,7 +10113,7 @@
           "line": -12.5,
           "odds": -135,
           "lab": "ORE",
-          "needs": "Oregon win by 13 or more (-12\u00bd vs Washington, bought 1)"
+          "needs": "Oregon win by 13 or more (-12½ vs Washington, bought 1)"
         }
       ],
       "accepted_date_pt": "2026-11-28"
@@ -10135,7 +10140,7 @@
           "line": -13.5,
           "odds": -115,
           "lab": "ORE",
-          "needs": "Oregon win by 14 or more (-13\u00bd vs Washington)"
+          "needs": "Oregon win by 14 or more (-13½ vs Washington)"
         },
         {
           "type": "sp",
@@ -10162,7 +10167,7 @@
           "line": -6,
           "odds": -120,
           "lab": "MIN",
-          "needs": "Minnesota Vikings win by 7 or more (-6 vs Atlanta, bought \u00bd; win by exactly 6 = push)"
+          "needs": "Minnesota Vikings win by 7 or more (-6 vs Atlanta, bought ½; win by exactly 6 = push)"
         },
         {
           "type": "sp",
@@ -10171,7 +10176,7 @@
           "line": -3,
           "odds": -136,
           "lab": "NYG",
-          "needs": "New York Giants win by 4 or more (-3 at Indianapolis, bought \u00bd; win by exactly 3 = push)"
+          "needs": "New York Giants win by 4 or more (-3 at Indianapolis, bought ½; win by exactly 3 = push)"
         },
         {
           "type": "sp",
@@ -10180,7 +10185,7 @@
           "line": -6.5,
           "odds": -110,
           "lab": "HOU",
-          "needs": "Houston Texans win by 7 or more (-6\u00bd vs Baltimore)"
+          "needs": "Houston Texans win by 7 or more (-6½ vs Baltimore)"
         },
         {
           "type": "sp",
@@ -10216,7 +10221,7 @@
           "line": -6.5,
           "odds": -110,
           "lab": "HOU",
-          "needs": "Houston Texans win by 7 or more (-6\u00bd vs Baltimore)"
+          "needs": "Houston Texans win by 7 or more (-6½ vs Baltimore)"
         }
       ],
       "accepted_date_pt": "2026-11-29"
@@ -10234,7 +10239,7 @@
           "line": -3,
           "odds": -136,
           "lab": "NYG",
-          "needs": "New York Giants win by 4 or more (-3 at Indianapolis, bought \u00bd; win by exactly 3 = push)"
+          "needs": "New York Giants win by 4 or more (-3 at Indianapolis, bought ½; win by exactly 3 = push)"
         },
         {
           "type": "sp",
@@ -10243,7 +10248,7 @@
           "line": -6.5,
           "odds": -110,
           "lab": "HOU",
-          "needs": "Houston Texans win by 7 or more (-6\u00bd vs Baltimore)"
+          "needs": "Houston Texans win by 7 or more (-6½ vs Baltimore)"
         }
       ],
       "accepted_date_pt": "2026-11-29"
@@ -10261,7 +10266,7 @@
           "line": 59.5,
           "odds": -110,
           "lab": "U59.5",
-          "needs": "59 or fewer total points, Oregon State + Fresno State (under 59\u00bd)"
+          "needs": "59 or fewer total points, Oregon State + Fresno State (under 59½)"
         },
         {
           "type": "sp",
@@ -10287,7 +10292,7 @@
           "line": 3.5,
           "odds": -115,
           "lab": "BAY",
-          "needs": "Baylor win, or lose by 3 or fewer (+3\u00bd at Houston)"
+          "needs": "Baylor win, or lose by 3 or fewer (+3½ at Houston)"
         },
         {
           "type": "sp",
@@ -10313,7 +10318,7 @@
           "line": -6.5,
           "odds": null,
           "lab": "CLE",
-          "needs": "Cleveland Browns win by 7 or more (-6\u00bd vs Las Vegas)"
+          "needs": "Cleveland Browns win by 7 or more (-6½ vs Las Vegas)"
         },
         {
           "type": "tot",
@@ -10322,7 +10327,7 @@
           "line": 37.5,
           "odds": null,
           "lab": "U37.5",
-          "needs": "37 or fewer total points, Raiders + Browns (under 37\u00bd)"
+          "needs": "37 or fewer total points, Raiders + Browns (under 37½)"
         }
       ]
     },
@@ -10340,7 +10345,7 @@
           "line": -3.5,
           "odds": -105,
           "lab": "TB",
-          "needs": "Tampa Bay Buccaneers win by 4 or more (-3\u00bd vs Carolina)"
+          "needs": "Tampa Bay Buccaneers win by 4 or more (-3½ vs Carolina)"
         },
         {
           "type": "tot",
@@ -10349,7 +10354,7 @@
           "line": 43,
           "odds": -120,
           "lab": "O43",
-          "needs": "44 or more total points, Panthers + Buccaneers (over 43, bought \u00bd; exactly 43 pushes)"
+          "needs": "44 or more total points, Panthers + Buccaneers (over 43, bought ½; exactly 43 pushes)"
         }
       ]
     },
@@ -10375,7 +10380,7 @@
           "line": 42,
           "odds": -140,
           "lab": "O42",
-          "needs": "43 or more total points, Panthers + Buccaneers (over 42, bought 1\u00bd; exactly 42 pushes)"
+          "needs": "43 or more total points, Panthers + Buccaneers (over 42, bought 1½; exactly 42 pushes)"
         }
       ]
     },
@@ -10392,7 +10397,7 @@
           "line": 55.5,
           "odds": -110,
           "lab": "U55.5",
-          "needs": "55 or fewer total points, San Diego State + Boise State (under 55\u00bd)"
+          "needs": "55 or fewer total points, San Diego State + Boise State (under 55½)"
         }
       ]
     },
@@ -10453,7 +10458,7 @@
           "line": -3.5,
           "odds": -131,
           "lab": "ILL",
-          "needs": "Illinois win by 4 or more (-3\u00bd vs UConn, bought 1)"
+          "needs": "Illinois win by 4 or more (-3½ vs UConn, bought 1)"
         }
       ]
     },
@@ -10471,7 +10476,7 @@
           "line": 1.5,
           "odds": -120,
           "lab": "LAR",
-          "needs": "Los Angeles Rams win, or lose by 1 (+1\u00bd vs Kansas City, bought \u00bd)"
+          "needs": "Los Angeles Rams win, or lose by 1 (+1½ vs Kansas City, bought ½)"
         }
       ]
     },
@@ -10497,7 +10502,7 @@
           "line": 7.5,
           "odds": -110,
           "lab": "BUFF",
-          "needs": "Buffalo win, or lose by 7 or fewer (+7\u00bd vs Toledo, MAC Championship)"
+          "needs": "Buffalo win, or lose by 7 or fewer (+7½ vs Toledo, MAC Championship)"
         }
       ]
     },
@@ -10531,7 +10536,7 @@
           "line": 7.5,
           "odds": -110,
           "lab": "BUFF",
-          "needs": "Buffalo win, or lose by 7 or fewer (+7\u00bd vs Toledo, MAC Championship)"
+          "needs": "Buffalo win, or lose by 7 or fewer (+7½ vs Toledo, MAC Championship)"
         }
       ]
     },
@@ -10618,7 +10623,7 @@
           "line": -8.5,
           "odds": null,
           "lab": "UGA",
-          "needs": "Georgia win by 9 or more (-8\u00bd vs Texas, SEC Championship)"
+          "needs": "Georgia win by 9 or more (-8½ vs Texas, SEC Championship)"
         },
         {
           "type": "tot",
@@ -10627,7 +10632,7 @@
           "line": 43.5,
           "odds": null,
           "lab": "O43.5",
-          "needs": "44 or more total points, Texas + Georgia (over 43\u00bd)"
+          "needs": "44 or more total points, Texas + Georgia (over 43½)"
         },
         {
           "type": "tot",
@@ -10636,7 +10641,7 @@
           "line": 39.5,
           "odds": null,
           "lab": "U39.5",
-          "needs": "39 or fewer total points, UCLA + Indiana (under 39\u00bd)"
+          "needs": "39 or fewer total points, UCLA + Indiana (under 39½)"
         },
         {
           "type": "sp",
@@ -10645,7 +10650,7 @@
           "line": -13.5,
           "odds": null,
           "lab": "IND",
-          "needs": "Indiana win by 14 or more (-13\u00bd vs UCLA, Big 10 Championship)"
+          "needs": "Indiana win by 14 or more (-13½ vs UCLA, Big 10 Championship)"
         }
       ]
     },
@@ -10663,7 +10668,7 @@
           "line": -8.5,
           "odds": null,
           "lab": "UGA",
-          "needs": "Georgia win by 9 or more (-8\u00bd vs Texas, SEC Championship)"
+          "needs": "Georgia win by 9 or more (-8½ vs Texas, SEC Championship)"
         },
         {
           "type": "tot",
@@ -10672,7 +10677,7 @@
           "line": 43.5,
           "odds": null,
           "lab": "O43.5",
-          "needs": "44 or more total points, Texas + Georgia (over 43\u00bd)"
+          "needs": "44 or more total points, Texas + Georgia (over 43½)"
         }
       ]
     },
@@ -10699,7 +10704,7 @@
           "line": -13.5,
           "odds": -125,
           "lab": "IND",
-          "needs": "Indiana win by 14 or more (-13\u00bd vs UCLA, bought \u00bd, Big 10 Championship)"
+          "needs": "Indiana win by 14 or more (-13½ vs UCLA, bought ½, Big 10 Championship)"
         }
       ]
     },
@@ -10735,7 +10740,7 @@
           "line": -13.5,
           "odds": -125,
           "lab": "IND",
-          "needs": "Indiana win by 14 or more (-13\u00bd vs UCLA, bought \u00bd, Big 10 Championship)"
+          "needs": "Indiana win by 14 or more (-13½ vs UCLA, bought ½, Big 10 Championship)"
         }
       ]
     },
@@ -10807,7 +10812,7 @@
           "line": 43.5,
           "odds": -110,
           "lab": "O43.5",
-          "needs": "44 or more total points, Chiefs + Rams (over 43\u00bd)"
+          "needs": "44 or more total points, Chiefs + Rams (over 43½)"
         }
       ]
     },
@@ -10825,7 +10830,7 @@
           "line": -13.5,
           "odds": null,
           "lab": "IND",
-          "needs": "Indiana win by 14 or more (-13\u00bd vs UCLA, Big 10 Championship)"
+          "needs": "Indiana win by 14 or more (-13½ vs UCLA, Big 10 Championship)"
         },
         {
           "type": "tot",
@@ -10834,7 +10839,7 @@
           "line": 40.5,
           "odds": null,
           "lab": "O40.5",
-          "needs": "41 or more total points, UCLA + Indiana (over 40\u00bd)"
+          "needs": "41 or more total points, UCLA + Indiana (over 40½)"
         },
         {
           "type": "sp",
@@ -10843,7 +10848,7 @@
           "line": -4.5,
           "odds": null,
           "lab": "UTSA",
-          "needs": "UTSA win by 5 or more (-4\u00bd vs North Texas, American Championship)"
+          "needs": "UTSA win by 5 or more (-4½ vs North Texas, American Championship)"
         },
         {
           "type": "tot",
@@ -10852,7 +10857,7 @@
           "line": 57.5,
           "odds": null,
           "lab": "O57.5",
-          "needs": "58 or more total points, North Texas + UTSA (over 57\u00bd)"
+          "needs": "58 or more total points, North Texas + UTSA (over 57½)"
         }
       ]
     },
@@ -10870,7 +10875,7 @@
           "line": -13.5,
           "odds": null,
           "lab": "IND",
-          "needs": "Indiana win by 14 or more (-13\u00bd vs UCLA, Big 10 Championship)"
+          "needs": "Indiana win by 14 or more (-13½ vs UCLA, Big 10 Championship)"
         },
         {
           "type": "tot",
@@ -10879,7 +10884,7 @@
           "line": 40.5,
           "odds": null,
           "lab": "O40.5",
-          "needs": "41 or more total points, UCLA + Indiana (over 40\u00bd)"
+          "needs": "41 or more total points, UCLA + Indiana (over 40½)"
         }
       ]
     },
@@ -10897,7 +10902,7 @@
           "line": -4.5,
           "odds": null,
           "lab": "SF",
-          "needs": "San Francisco 49ers win by 5 or more (live -4\u00bd at New York Giants)"
+          "needs": "San Francisco 49ers win by 5 or more (live -4½ at New York Giants)"
         }
       ]
     },
@@ -10915,7 +10920,7 @@
           "line": 53.5,
           "odds": null,
           "lab": "O53.5",
-          "needs": "54 or more total points, 49ers + Giants (over 53\u00bd, live)"
+          "needs": "54 or more total points, 49ers + Giants (over 53½, live)"
         }
       ]
     },
@@ -10933,7 +10938,7 @@
           "line": -6.5,
           "odds": null,
           "lab": "SF",
-          "needs": "San Francisco 49ers win by 7 or more (live -6\u00bd at New York Giants)"
+          "needs": "San Francisco 49ers win by 7 or more (live -6½ at New York Giants)"
         }
       ]
     },
@@ -10960,7 +10965,7 @@
           "line": 51.5,
           "odds": -106,
           "lab": "U51.5",
-          "needs": "51 or fewer total points, Cowboys + Seahawks (under 51\u00bd)"
+          "needs": "51 or fewer total points, Cowboys + Seahawks (under 51½)"
         }
       ]
     },
@@ -10987,7 +10992,7 @@
           "line": 36.5,
           "odds": -114,
           "lab": "U36.5",
-          "needs": "36 or fewer total points, Texans + Steelers (under 36\u00bd, bought \u00bd)"
+          "needs": "36 or fewer total points, Texans + Steelers (under 36½, bought ½)"
         }
       ]
     },
@@ -11005,7 +11010,7 @@
           "line": -7.5,
           "odds": null,
           "lab": "MIN",
-          "needs": "Minnesota Vikings win by 8 or more (-7\u00bd vs Carolina)"
+          "needs": "Minnesota Vikings win by 8 or more (-7½ vs Carolina)"
         },
         {
           "type": "tot",
@@ -11014,7 +11019,7 @@
           "line": 44.5,
           "odds": null,
           "lab": "O44.5",
-          "needs": "45 or more total points, Panthers + Vikings (over 44\u00bd)"
+          "needs": "45 or more total points, Panthers + Vikings (over 44½)"
         }
       ]
     },
@@ -11032,7 +11037,7 @@
           "line": 44.5,
           "odds": null,
           "lab": "O44.5",
-          "needs": "45 or more total points, Bills + Patriots (over 44\u00bd)"
+          "needs": "45 or more total points, Bills + Patriots (over 44½)"
         },
         {
           "type": "sp",
@@ -11041,7 +11046,7 @@
           "line": -8.5,
           "odds": null,
           "lab": "BUF",
-          "needs": "Buffalo Bills win by 9 or more (-8\u00bd at New England)"
+          "needs": "Buffalo Bills win by 9 or more (-8½ at New England)"
         },
         {
           "type": "sp",
@@ -11050,7 +11055,7 @@
           "line": -7.5,
           "odds": null,
           "lab": "MIN",
-          "needs": "Minnesota Vikings win by 8 or more (-7\u00bd vs Carolina)"
+          "needs": "Minnesota Vikings win by 8 or more (-7½ vs Carolina)"
         },
         {
           "type": "tot",
@@ -11059,7 +11064,7 @@
           "line": 44.5,
           "odds": null,
           "lab": "O44.5",
-          "needs": "45 or more total points, Panthers + Vikings (over 44\u00bd)"
+          "needs": "45 or more total points, Panthers + Vikings (over 44½)"
         }
       ]
     },
@@ -11077,7 +11082,7 @@
           "line": 44.5,
           "odds": null,
           "lab": "O44.5",
-          "needs": "45 or more total points, Bills + Patriots (over 44\u00bd)"
+          "needs": "45 or more total points, Bills + Patriots (over 44½)"
         },
         {
           "type": "sp",
@@ -11086,7 +11091,7 @@
           "line": -8.5,
           "odds": null,
           "lab": "BUF",
-          "needs": "Buffalo Bills win by 9 or more (-8\u00bd at New England)"
+          "needs": "Buffalo Bills win by 9 or more (-8½ at New England)"
         }
       ]
     },
@@ -11124,7 +11129,7 @@
           "line": -8.5,
           "odds": -105,
           "lab": "BUF",
-          "needs": "Buffalo Bills win by 9 or more (-8\u00bd at New England)"
+          "needs": "Buffalo Bills win by 9 or more (-8½ at New England)"
         }
       ]
     },
@@ -11141,7 +11146,7 @@
           "line": 7.5,
           "odds": -130,
           "lab": "DAL",
-          "needs": "Dallas Cowboys win, or lose by 7 or fewer (+7\u00bd at Seattle, bought \u00bd)"
+          "needs": "Dallas Cowboys win, or lose by 7 or fewer (+7½ at Seattle, bought ½)"
         },
         {
           "type": "tot",
@@ -11150,7 +11155,7 @@
           "line": 51,
           "odds": -124,
           "lab": "O51",
-          "needs": "52 or more total points, Cowboys + Seahawks (over 51, bought \u00bd; exactly 51 pushes)"
+          "needs": "52 or more total points, Cowboys + Seahawks (over 51, bought ½; exactly 51 pushes)"
         }
       ]
     },
@@ -11167,7 +11172,7 @@
           "line": -6.5,
           "odds": -120,
           "lab": "SEA",
-          "needs": "Seattle Seahawks win by 7 or more (-6\u00bd vs Dallas, bought \u00bd)"
+          "needs": "Seattle Seahawks win by 7 or more (-6½ vs Dallas, bought ½)"
         },
         {
           "type": "tot",
@@ -11176,7 +11181,7 @@
           "line": 52,
           "odds": -116,
           "lab": "U52",
-          "needs": "51 or fewer total points, Cowboys + Seahawks (under 52, bought \u00bd; exactly 52 pushes)"
+          "needs": "51 or fewer total points, Cowboys + Seahawks (under 52, bought ½; exactly 52 pushes)"
         }
       ]
     },
@@ -11193,7 +11198,7 @@
           "line": -3.5,
           "odds": null,
           "lab": "HOU",
-          "needs": "Houston Texans win by 4 or more (live -3\u00bd at Pittsburgh)"
+          "needs": "Houston Texans win by 4 or more (live -3½ at Pittsburgh)"
         }
       ]
     },
@@ -11210,7 +11215,67 @@
           "line": 33.5,
           "odds": null,
           "lab": "U33.5",
-          "needs": "33 or fewer total points, Texans + Steelers (under 33\u00bd, live)"
+          "needs": "33 or fewer total points, Texans + Steelers (under 33½, live)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1023125698",
+      "sport": "NBA",
+      "stake": 22,
+      "towin": 57.42,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "PHX1210",
+          "side": "a",
+          "line": -3.5,
+          "odds": -112,
+          "lab": "OKC",
+          "needs": "Oklahoma City Thunder win by 4 or more (-3½ at Phoenix)"
+        },
+        {
+          "type": "tot",
+          "game": "PHX1210",
+          "ou": "o",
+          "line": 222.5,
+          "odds": -110,
+          "lab": "O222.5",
+          "needs": "223 or more total points, Thunder + Suns (over 222½)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1023125626",
+      "sport": "NBA",
+      "stake": 22,
+      "towin": 16.42,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "PHX1210",
+          "side": "a",
+          "line": -2.5,
+          "odds": -134,
+          "lab": "OKC",
+          "needs": "Oklahoma City Thunder win by 3 or more (-2½ at Phoenix, buying -1)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1023125475",
+      "sport": "NFL",
+      "stake": 22,
+      "towin": 18.33,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "NE1210",
+          "side": "a",
+          "line": -3.5,
+          "odds": null,
+          "lab": "MIN",
+          "needs": "Minnesota Vikings win by 4 or more (live -3½ at New England)"
         }
       ]
     }
@@ -11407,6 +11472,10 @@
     "MIN1123": [
       "401910040",
       "2026-11-23"
+    ],
+    "PHX1210": [
+      "401937113",
+      "2026-12-10"
     ]
   },
   "mma_games": {
