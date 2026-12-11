@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-10.2",
+  "version": "2026-12-10.3",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -11364,6 +11364,49 @@
           "needs": "Memphis Grizzlies win, or lose by 9 or fewer (+10 vs San Antonio, bought -½; lose by exactly 10 pushes)"
         }
       ]
+    },
+    {
+      "ticket_id": "1023202429",
+      "sport": "NCAAB",
+      "stake": 11,
+      "towin": 26.62,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "UTSA1211",
+          "side": "h",
+          "line": -1,
+          "odds": -126,
+          "lab": "UTSA",
+          "needs": "UTSA win by 2 or more (-1 vs Denver, buying -1; win by exactly 1 pushes)"
+        },
+        {
+          "type": "tot",
+          "game": "UTSA1211",
+          "ou": "u",
+          "line": 145.5,
+          "odds": -110,
+          "lab": "U145.5",
+          "needs": "145 or fewer total points, Denver + UTSA (under 145½)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1023202270",
+      "sport": "NCAAB",
+      "stake": 22,
+      "towin": 19.13,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "UTSA1211",
+          "side": "h",
+          "line": -1.5,
+          "odds": -115,
+          "lab": "UTSA",
+          "needs": "UTSA win by 2 or more (-1½ vs Denver, buying -½)"
+        }
+      ]
     }
   ],
   "futures": [
@@ -11685,6 +11728,11 @@
       "Duke Blue Devils",
       "Georgia Bulldogs",
       "20261208"
+    ],
+    "UTSA1211": [
+      "UTSA Roadrunners",
+      "Denver Pioneers",
+      "20261211"
     ]
   },
   "featured_ticket_ids": [
