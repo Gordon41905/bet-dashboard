@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-10.1",
+  "version": "2026-12-10.2",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -11278,6 +11278,92 @@
           "needs": "Minnesota Vikings win by 4 or more (live -3½ at New England)"
         }
       ]
+    },
+    {
+      "ticket_id": "1022729972",
+      "sport": "NBA",
+      "stake": 22,
+      "towin": 55.44,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "DUKE1208",
+          "side": "a",
+          "line": 12.5,
+          "odds": -113,
+          "lab": "UGA",
+          "needs": "Georgia win, or lose by 12 or fewer (+12½ vs Duke, neutral court)"
+        },
+        {
+          "type": "tot",
+          "game": "MEM1208",
+          "ou": "o",
+          "line": 217.5,
+          "odds": -115,
+          "lab": "O217.5",
+          "needs": "218 or more total points, Spurs + Grizzlies (over 217½)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1022729715",
+      "sport": "NBA",
+      "stake": 22,
+      "towin": 52.36,
+      "legs": [
+        {
+          "type": "tot",
+          "game": "MEM1208",
+          "ou": "o",
+          "line": 217,
+          "odds": -120,
+          "lab": "O217",
+          "needs": "218 or more total points, Spurs + Grizzlies (over 217, bought ½; exactly 217 pushes)"
+        },
+        {
+          "type": "sp",
+          "game": "MEM1208",
+          "side": "h",
+          "line": 10,
+          "odds": -118,
+          "lab": "MEM",
+          "needs": "Memphis Grizzlies win, or lose by 9 or fewer (+10 vs San Antonio, bought -½; lose by exactly 10 pushes)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1022729658",
+      "sport": "NBA",
+      "stake": 22,
+      "towin": 18.33,
+      "legs": [
+        {
+          "type": "tot",
+          "game": "MEM1208",
+          "ou": "o",
+          "line": 217,
+          "odds": -120,
+          "lab": "O217",
+          "needs": "218 or more total points, Spurs + Grizzlies (over 217, bought ½; exactly 217 pushes)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1022729486",
+      "sport": "NBA",
+      "stake": 11,
+      "towin": 9.32,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "MEM1208",
+          "side": "h",
+          "line": 10,
+          "odds": -118,
+          "lab": "MEM",
+          "needs": "Memphis Grizzlies win, or lose by 9 or fewer (+10 vs San Antonio, bought -½; lose by exactly 10 pushes)"
+        }
+      ]
     }
   ],
   "futures": [
@@ -11476,6 +11562,10 @@
     "PHX1210": [
       "401937113",
       "2026-12-10"
+    ],
+    "MEM1208": [
+      "401937080",
+      "2026-12-08"
     ]
   },
   "mma_games": {
@@ -11590,6 +11680,11 @@
       "Seton Hall Pirates",
       "Kansas State Wildcats",
       "20261204"
+    ],
+    "DUKE1208": [
+      "Duke Blue Devils",
+      "Georgia Bulldogs",
+      "20261208"
     ]
   },
   "featured_ticket_ids": [
