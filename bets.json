@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-10.3",
+  "version": "2026-12-12.1",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -545,6 +545,11 @@
       "UTSA",
       "North Texas",
       "20261205"
+    ],
+    "ARMY1212": [
+      "Army Black Knights",
+      "Navy Midshipmen",
+      "20261212"
     ]
   },
   "nfl_games": {
@@ -907,6 +912,21 @@
       "New England Patriots",
       "Minnesota Vikings",
       "20261210"
+    ],
+    "SF1213": [
+      "San Francisco 49ers",
+      "Los Angeles Rams",
+      "20261213"
+    ],
+    "PHI1213": [
+      "Philadelphia Eagles",
+      "Indianapolis Colts",
+      "20261213"
+    ],
+    "NYJ1213": [
+      "New York Jets",
+      "Denver Broncos",
+      "20261213"
     ]
   },
   "tickets": [
@@ -11407,6 +11427,421 @@
           "needs": "UTSA win by 2 or more (-1½ vs Denver, buying -½)"
         }
       ]
+    },
+    {
+      "ticket_id": "1023712471",
+      "sport": "NFL",
+      "stake": 12,
+      "towin": 31.68,
+      "legs": [
+        {
+          "type": "tot",
+          "game": "SF1213",
+          "ou": "o",
+          "line": 46.5,
+          "odds": -110,
+          "lab": "O46.5",
+          "needs": "47 or more total points, Rams + 49ers (over 46½)"
+        },
+        {
+          "type": "sp",
+          "game": "SF1213",
+          "side": "h",
+          "line": -5.5,
+          "odds": -110,
+          "lab": "SF",
+          "needs": "San Francisco 49ers win by 6 or more (-5½ vs Los Angeles Rams)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1023712173",
+      "sport": "NFL",
+      "stake": 33,
+      "towin": 86.46,
+      "legs": [
+        {
+          "type": "tot",
+          "game": "PHI1213",
+          "ou": "o",
+          "line": 42.5,
+          "odds": -111,
+          "lab": "O42.5",
+          "needs": "43 or more total points, Colts + Eagles (over 42½)"
+        },
+        {
+          "type": "sp",
+          "game": "SF1213",
+          "side": "h",
+          "line": -5.5,
+          "odds": -110,
+          "lab": "SF",
+          "needs": "San Francisco 49ers win by 6 or more (-5½ vs Los Angeles Rams)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1023712137",
+      "sport": "NFL",
+      "stake": 22,
+      "towin": 120.12,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "NYJ1213",
+          "side": "a",
+          "line": -2.5,
+          "odds": -130,
+          "lab": "DEN",
+          "needs": "Denver Broncos win by 3 or more (-2½ at New York Jets, buying -½)"
+        },
+        {
+          "type": "tot",
+          "game": "PHI1213",
+          "ou": "o",
+          "line": 42.5,
+          "odds": -111,
+          "lab": "O42.5",
+          "needs": "43 or more total points, Colts + Eagles (over 42½)"
+        },
+        {
+          "type": "sp",
+          "game": "SF1213",
+          "side": "h",
+          "line": -5.5,
+          "odds": -110,
+          "lab": "SF",
+          "needs": "San Francisco 49ers win by 6 or more (-5½ vs Los Angeles Rams)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1023711954",
+      "sport": "NFL",
+      "stake": 22,
+      "towin": 51.92,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "NYJ1213",
+          "side": "a",
+          "line": -2.5,
+          "odds": -130,
+          "lab": "DEN",
+          "needs": "Denver Broncos win by 3 or more (-2½ at New York Jets, buying -½)"
+        },
+        {
+          "type": "tot",
+          "game": "PHI1213",
+          "ou": "o",
+          "line": 42.5,
+          "odds": -111,
+          "lab": "O42.5",
+          "needs": "43 or more total points, Colts + Eagles (over 42½)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1023711791",
+      "sport": "NFL",
+      "stake": 11,
+      "towin": 29.92,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "NYJ1213",
+          "side": "a",
+          "line": -3,
+          "odds": -105,
+          "lab": "DEN",
+          "needs": "Denver Broncos win by 4 or more (-3 at New York Jets; win by exactly 3 pushes)"
+        },
+        {
+          "type": "tot",
+          "game": "NYJ1213",
+          "ou": "o",
+          "line": 43,
+          "odds": -110,
+          "lab": "O43",
+          "needs": "44 or more total points, Broncos + Jets (over 43; exactly 43 pushes)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1023581453",
+      "sport": "NBA",
+      "stake": 16.92,
+      "towin": 15.67,
+      "accepted_date_pt": "2026-12-12",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "PHI1212",
+          "side": "h",
+          "line": -2,
+          "odds": -108,
+          "lab": "PHI",
+          "needs": "Philadelphia 76ers win by 3 or more (-2 vs Orlando; win by exactly 2 pushes)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1023488764",
+      "sport": "CFB",
+      "stake": 11,
+      "towin": 9.17,
+      "settled": "2026-12-12",
+      "bookmaker_status": "LOST",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "SCST1212",
+          "side": "h",
+          "line": -14.5,
+          "odds": null,
+          "lab": "SCST",
+          "needs": "South Carolina State win by 15 or more (live -14.5 vs Prairie View A&M, Celebration Bowl)"
+        }
+      ],
+      "bookmaker_settlement": {
+        "result": "LOST",
+        "actual_return": 0,
+        "graded_at": "2026-12-12",
+        "source": "BetOnline Graded tab video Dec 12 2026 9:31 PM PT"
+      }
+    },
+    {
+      "ticket_id": "1023487234",
+      "sport": "CFB",
+      "stake": 11,
+      "towin": 9.57,
+      "settled": "2026-12-12",
+      "bookmaker_status": "LOST",
+      "legs": [
+        {
+          "type": "tot",
+          "game": "SCST1212",
+          "ou": "u",
+          "line": 58.5,
+          "odds": null,
+          "lab": "U58.5",
+          "needs": "58 or fewer total points, Prairie View A&M + South Carolina State (under 58.5, live)"
+        }
+      ],
+      "bookmaker_settlement": {
+        "result": "LOST",
+        "actual_return": 0,
+        "graded_at": "2026-12-12",
+        "source": "BetOnline Graded tab video Dec 12 2026 9:31 PM PT"
+      }
+    },
+    {
+      "ticket_id": "1023485457",
+      "sport": "CFB",
+      "stake": 11,
+      "towin": 9.57,
+      "settled": "2026-12-12",
+      "bookmaker_status": "LOST",
+      "legs": [
+        {
+          "type": "tot",
+          "game": "SCST1212",
+          "ou": "u",
+          "line": 52.5,
+          "odds": null,
+          "lab": "U52.5",
+          "needs": "52 or fewer total points, Prairie View A&M + South Carolina State (under 52.5, live)"
+        }
+      ],
+      "bookmaker_settlement": {
+        "result": "LOST",
+        "actual_return": 0,
+        "graded_at": "2026-12-12",
+        "source": "BetOnline Graded tab video Dec 12 2026 9:31 PM PT"
+      }
+    },
+    {
+      "ticket_id": "1023485299",
+      "sport": "CFB",
+      "stake": 11,
+      "towin": 9.57,
+      "settled": "2026-12-12",
+      "bookmaker_status": "LOST",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "SCST1212",
+          "side": "h",
+          "line": -6.5,
+          "odds": null,
+          "lab": "SCST",
+          "needs": "South Carolina State win by 7 or more (live -6.5 vs Prairie View A&M, Celebration Bowl)"
+        }
+      ],
+      "bookmaker_settlement": {
+        "result": "LOST",
+        "actual_return": 0,
+        "graded_at": "2026-12-12",
+        "source": "BetOnline Graded tab video Dec 12 2026 9:31 PM PT"
+      }
+    },
+    {
+      "ticket_id": "1023469735",
+      "sport": "CFB",
+      "stake": 22,
+      "towin": 17.6,
+      "accepted_date_pt": "2026-12-12",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "ARMY1212",
+          "side": "a",
+          "line": -2.5,
+          "odds": -125,
+          "lab": "NAVY",
+          "needs": "Navy win by 3 or more (-2½ vs Army, buying -½, neutral site)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1023466231",
+      "sport": "CFB",
+      "stake": 22,
+      "towin": 52.8,
+      "accepted_date_pt": "2026-12-12",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "ARMY1212",
+          "side": "a",
+          "line": -2.5,
+          "odds": -125,
+          "lab": "NAVY",
+          "needs": "Navy win by 3 or more (-2½ vs Army, buying -½, neutral site)"
+        },
+        {
+          "type": "tot",
+          "game": "ARMY1212",
+          "ou": "u",
+          "line": 39,
+          "odds": -112,
+          "lab": "U39",
+          "needs": "38 or fewer total points, Navy + Army (under 39; exactly 39 pushes)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1023350725",
+      "sport": "Basketball",
+      "stake": 11,
+      "towin": 9.91,
+      "settled": "2026-12-12",
+      "bookmaker_status": "LOST",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "GUA1212",
+          "side": "h",
+          "line": -8.5,
+          "odds": null,
+          "lab": "GUA",
+          "needs": "FG Guasave win by 9 or more (live -8.5 vs Guaycuras La Paz)"
+        }
+      ],
+      "bookmaker_settlement": {
+        "result": "LOST",
+        "actual_return": 0,
+        "graded_at": "2026-12-12",
+        "source": "BetOnline Graded tab video Dec 12 2026 9:31 PM PT. Mexican CIBAPAC game, not on ESPN."
+      }
+    },
+    {
+      "ticket_id": "1023343237",
+      "sport": "NCAAB",
+      "stake": 22,
+      "towin": 54.12,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "SDSU1211",
+          "side": "a",
+          "line": 13.5,
+          "odds": -110,
+          "lab": "MTST",
+          "needs": "Montana State win, or lose by 13 or fewer (+13½ at San Diego State)"
+        },
+        {
+          "type": "sp",
+          "game": "UCI1211",
+          "side": "h",
+          "line": -11.5,
+          "odds": -123,
+          "lab": "UCI",
+          "needs": "UC Irvine win by 12 or more (-11½ vs Northern Iowa, buying -½)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1023343175",
+      "sport": "NCAAB",
+      "stake": 11,
+      "towin": 10.0,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "SDSU1211",
+          "side": "a",
+          "line": 13.5,
+          "odds": -110,
+          "lab": "MTST",
+          "needs": "Montana State win, or lose by 13 or fewer (+13½ at San Diego State)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1023309709",
+      "sport": "NCAAB",
+      "stake": 11,
+      "towin": 10.23,
+      "accepted_date_pt": "2026-12-11",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "WIU1211",
+          "side": "h",
+          "line": 11.5,
+          "odds": -107,
+          "lab": "WIU",
+          "needs": "Western Illinois win, or lose by 11 or fewer (+11½ vs Tennessee State)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1023203051",
+      "sport": "NCAAB",
+      "stake": 11,
+      "towin": 28.27,
+      "accepted_date_pt": "2026-12-11",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "UTSA1211",
+          "side": "h",
+          "line": -2,
+          "odds": -105,
+          "lab": "UTSA",
+          "needs": "UTSA win by 3 or more (-2 vs Denver; win by exactly 2 pushes)"
+        },
+        {
+          "type": "sp",
+          "game": "WIU1211",
+          "side": "h",
+          "line": 12.5,
+          "odds": -120,
+          "lab": "WIU",
+          "needs": "Western Illinois win, or lose by 12 or fewer (+12½ vs Tennessee State, buying -½)"
+        }
+      ]
     }
   ],
   "futures": [
@@ -11609,6 +12044,10 @@
     "MEM1208": [
       "401937080",
       "2026-12-08"
+    ],
+    "PHI1212": [
+      "401910092",
+      "2026-12-12"
     ]
   },
   "mma_games": {
@@ -11732,6 +12171,21 @@
     "UTSA1211": [
       "UTSA Roadrunners",
       "Denver Pioneers",
+      "20261211"
+    ],
+    "SDSU1211": [
+      "San Diego State Aztecs",
+      "Montana State Bobcats",
+      "20261211"
+    ],
+    "UCI1211": [
+      "UC Irvine Anteaters",
+      "Northern Iowa Panthers",
+      "20261211"
+    ],
+    "WIU1211": [
+      "Western Illinois Leathernecks",
+      "Tennessee State Tigers",
       "20261211"
     ]
   },
