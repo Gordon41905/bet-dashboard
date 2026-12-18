@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-17.2",
+  "version": "2026-12-18.1",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -554,6 +554,11 @@
     "BYU1218": [
       "BYU Cougars",
       "Indiana Hoosiers",
+      "20261218"
+    ],
+    "ALA1218": [
+      "Alabama Crimson Tide",
+      "Cincinnati Bearcats",
       "20261218"
     ]
   },
@@ -11944,6 +11949,105 @@
           "odds": null,
           "lab": "O61.5",
           "needs": "62 or more total points, 49ers + Chargers (over 61½, live)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1025117379",
+      "sport": "CFB",
+      "stake": 11,
+      "towin": 29.26,
+      "accepted_date_pt": "2026-12-18",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "BYU1218",
+          "side": "a",
+          "line": -1,
+          "odds": -110,
+          "lab": "IND",
+          "needs": "Indiana win by 2 or more (-1 at BYU; win by exactly 1 pushes)"
+        },
+        {
+          "type": "sp",
+          "game": "ALA1218",
+          "side": "h",
+          "line": -14,
+          "odds": -109,
+          "lab": "ALA",
+          "needs": "Alabama win by 15 or more (-14 vs Cincinnati, Gasparilla Bowl; win by exactly 14 pushes)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1025116554",
+      "sport": "CFB",
+      "stake": 33,
+      "towin": 99,
+      "accepted_date_pt": "2026-12-18",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "ALA1218",
+          "side": "h",
+          "line": -13.5,
+          "odds": null,
+          "lab": "ALA",
+          "needs": "Alabama win by 14 or more (-13½ vs Cincinnati, Gasparilla Bowl)"
+        },
+        {
+          "type": "tot",
+          "game": "ALA1218",
+          "ou": "u",
+          "line": 55.5,
+          "odds": null,
+          "lab": "U55.5",
+          "needs": "55 or fewer total points, Cincinnati + Alabama (under 55½)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1025116418",
+      "sport": "CFB",
+      "stake": 33,
+      "towin": 27.73,
+      "accepted_date_pt": "2026-12-18",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "ALA1218",
+          "side": "h",
+          "line": -13.5,
+          "odds": -119,
+          "lab": "ALA",
+          "needs": "Alabama win by 14 or more (-13½ vs Cincinnati, Gasparilla Bowl, buying -½)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1025025916",
+      "sport": "CFB",
+      "stake": 22,
+      "towin": 58.08,
+      "accepted_date_pt": "2026-12-18",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "BYU1218",
+          "side": "a",
+          "line": -1,
+          "odds": -110,
+          "lab": "IND",
+          "needs": "Indiana win by 2 or more (-1 at BYU; win by exactly 1 pushes)"
+        },
+        {
+          "type": "tot",
+          "game": "BYU1218",
+          "ou": "o",
+          "line": 43.5,
+          "odds": -110,
+          "lab": "O43.5",
+          "needs": "44 or more total points, Indiana + BYU (over 43½)"
         }
       ]
     }
