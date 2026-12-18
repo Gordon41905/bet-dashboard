@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-17.1",
+  "version": "2026-12-17.2",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -11927,6 +11927,23 @@
           "odds": -108,
           "lab": "O50.5",
           "needs": "51 or more total points, 49ers + Chargers (over 50½)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1024949609",
+      "sport": "NFL",
+      "stake": 11,
+      "towin": 9.57,
+      "legs": [
+        {
+          "type": "tot",
+          "game": "LAC1217",
+          "ou": "o",
+          "line": 61.5,
+          "odds": null,
+          "lab": "O61.5",
+          "needs": "62 or more total points, 49ers + Chargers (over 61½, live)"
         }
       ]
     }
