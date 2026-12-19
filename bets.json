@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-18.1",
+  "version": "2026-12-19.1",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -560,6 +560,21 @@
       "Alabama Crimson Tide",
       "Cincinnati Bearcats",
       "20261218"
+    ],
+    "TENN1219": [
+      "Tennessee Volunteers",
+      "Iowa Hawkeyes",
+      "20261219"
+    ],
+    "TEX1219": [
+      "Texas Longhorns",
+      "Boise State Broncos",
+      "20261219"
+    ],
+    "MIA1219": [
+      "Miami Hurricanes",
+      "Texas Tech Red Raiders",
+      "20261219"
     ]
   },
   "nfl_games": {
@@ -12048,6 +12063,144 @@
           "odds": -110,
           "lab": "O43.5",
           "needs": "44 or more total points, Indiana + BYU (over 43½)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1025403395",
+      "sport": "CFB",
+      "stake": 33,
+      "towin": 86.13,
+      "accepted_date_pt": "2026-12-19",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "TENN1219",
+          "side": "h",
+          "line": -3.5,
+          "odds": -112,
+          "lab": "TENN",
+          "needs": "Tennessee win by 4 or more (-3½ vs Iowa, CFP First Round)"
+        },
+        {
+          "type": "sp",
+          "game": "TEX1219",
+          "side": "a",
+          "line": 17.5,
+          "odds": -110,
+          "lab": "BSU",
+          "needs": "Boise State win, or lose by 17 or fewer (+17½ at Texas, CFP First Round)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1025402585",
+      "sport": "CFB",
+      "stake": 11,
+      "towin": 29.04,
+      "accepted_date_pt": "2026-12-19",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "TENN1219",
+          "side": "h",
+          "line": -3.5,
+          "odds": -110,
+          "lab": "TENN",
+          "needs": "Tennessee win by 4 or more (-3½ vs Iowa, CFP First Round)"
+        },
+        {
+          "type": "tot",
+          "game": "TENN1219",
+          "ou": "o",
+          "line": 37,
+          "odds": -110,
+          "lab": "O37",
+          "needs": "38 or more total points, Iowa + Tennessee (over 37; exactly 37 pushes)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1025402196",
+      "sport": "CFB",
+      "stake": 22,
+      "towin": 22.88,
+      "accepted_date_pt": "2026-12-19",
+      "legs": [
+        {
+          "type": "ml",
+          "game": "MIA1219",
+          "side": "h",
+          "odds": -300,
+          "lab": "MIA",
+          "needs": "Miami beat Texas Tech (moneyline, CFP First Round)"
+        },
+        {
+          "type": "ml",
+          "game": "TENN1219",
+          "side": "h",
+          "odds": -190,
+          "lab": "TENN",
+          "needs": "Tennessee beat Iowa (moneyline, CFP First Round)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1025402107",
+      "sport": "CFB",
+      "stake": 22,
+      "towin": 22.88,
+      "accepted_date_pt": "2026-12-19",
+      "legs": [
+        {
+          "type": "ml",
+          "game": "MIA1219",
+          "side": "h",
+          "odds": -300,
+          "lab": "MIA",
+          "needs": "Miami beat Texas Tech (moneyline, CFP First Round)"
+        },
+        {
+          "type": "ml",
+          "game": "TENN1219",
+          "side": "h",
+          "odds": -190,
+          "lab": "TENN",
+          "needs": "Tennessee beat Iowa (moneyline, CFP First Round)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1025401951",
+      "sport": "CFB",
+      "stake": 11,
+      "towin": 31.35,
+      "accepted_date_pt": "2026-12-19",
+      "legs": [
+        {
+          "type": "ml",
+          "game": "MIA1219",
+          "side": "h",
+          "odds": -300,
+          "lab": "MIA",
+          "needs": "Miami beat Texas Tech (moneyline, CFP First Round)"
+        },
+        {
+          "type": "ml",
+          "game": "TENN1219",
+          "side": "h",
+          "odds": -190,
+          "lab": "TENN",
+          "needs": "Tennessee beat Iowa (moneyline, CFP First Round)"
+        },
+        {
+          "type": "tot",
+          "game": "TEX1219",
+          "ou": "o",
+          "line": 51.5,
+          "odds": -112,
+          "lab": "O51.5",
+          "needs": "52 or more total points, Boise State + Texas (over 51½)"
         }
       ]
     }
