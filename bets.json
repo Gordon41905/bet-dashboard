@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-19.3",
+  "version": "2026-12-20.1",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -971,6 +971,26 @@
     "CAR1220": [
       "Carolina Panthers",
       "Cincinnati Bengals",
+      "20261220"
+    ],
+    "PIT1220": [
+      "Pittsburgh Steelers",
+      "Baltimore Ravens",
+      "20261220"
+    ],
+    "WSH1220": [
+      "Washington Commanders",
+      "Atlanta Falcons",
+      "20261220"
+    ],
+    "TEN1220": [
+      "Tennessee Titans",
+      "Indianapolis Colts",
+      "20261220"
+    ],
+    "LAR1220": [
+      "Los Angeles Rams",
+      "Dallas Cowboys",
       "20261220"
     ]
   },
@@ -12362,6 +12382,123 @@
           "odds": 100,
           "lab": "CHI",
           "needs": "Chicago Bears win, or lose by 2 or fewer (+3 at Buffalo; lose by exactly 3 pushes)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1025776174",
+      "sport": "NFL",
+      "stake": 11,
+      "towin": 133.38,
+      "accepted_date_pt": "2026-12-20",
+      "legs": [
+        {
+          "type": "tot",
+          "game": "PIT1220",
+          "ou": "u",
+          "line": 39.5,
+          "odds": null,
+          "lab": "U39.5",
+          "needs": "39 or fewer total points, Ravens + Steelers (under 39½)"
+        },
+        {
+          "type": "sp",
+          "game": "PIT1220",
+          "side": "h",
+          "line": -2.5,
+          "odds": null,
+          "lab": "PIT",
+          "needs": "Pittsburgh Steelers win by 3 or more (-2½ vs Baltimore)"
+        },
+        {
+          "type": "sp",
+          "game": "WSH1220",
+          "side": "h",
+          "line": -5.5,
+          "odds": null,
+          "lab": "WSH",
+          "needs": "Washington Commanders win by 6 or more (-5½ vs Atlanta)"
+        },
+        {
+          "type": "tot",
+          "game": "WSH1220",
+          "ou": "u",
+          "line": 43.5,
+          "odds": null,
+          "lab": "U43.5",
+          "needs": "43 or fewer total points, Falcons + Commanders (under 43½)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1025775392",
+      "sport": "NFL",
+      "stake": 11,
+      "towin": 30.25,
+      "accepted_date_pt": "2026-12-20",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "WSH1220",
+          "side": "h",
+          "line": -5.5,
+          "odds": null,
+          "lab": "WSH",
+          "needs": "Washington Commanders win by 6 or more (-5½ vs Atlanta)"
+        },
+        {
+          "type": "tot",
+          "game": "WSH1220",
+          "ou": "u",
+          "line": 43.5,
+          "odds": null,
+          "lab": "U43.5",
+          "needs": "43 or fewer total points, Falcons + Commanders (under 43½)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1025773270",
+      "sport": "NFL",
+      "stake": 22,
+      "towin": 44,
+      "accepted_date_pt": "2026-12-20",
+      "legs": [
+        {
+          "type": "tot",
+          "game": "TEN1220",
+          "ou": "o",
+          "line": 46.5,
+          "odds": -133,
+          "lab": "O46.5",
+          "needs": "47 or more total points, Colts + Titans (over 46½, buying 1)"
+        },
+        {
+          "type": "sp",
+          "game": "LAR1220",
+          "side": "h",
+          "line": -3,
+          "odds": -140,
+          "lab": "LAR",
+          "needs": "Los Angeles Rams win by 4 or more (-3 vs Dallas, buying -½; win by exactly 3 pushes)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1025772773",
+      "sport": "NFL",
+      "stake": 22,
+      "towin": 16.54,
+      "accepted_date_pt": "2026-12-20",
+      "legs": [
+        {
+          "type": "tot",
+          "game": "TEN1220",
+          "ou": "o",
+          "line": 46.5,
+          "odds": -133,
+          "lab": "O46.5",
+          "needs": "47 or more total points, Colts + Titans (over 46½, buying 1)"
         }
       ]
     }
