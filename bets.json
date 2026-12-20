@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-20.1",
+  "version": "2026-12-20.2",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -12499,6 +12499,51 @@
           "odds": -133,
           "lab": "O46.5",
           "needs": "47 or more total points, Colts + Titans (over 46½, buying 1)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1025782122",
+      "sport": "NFL",
+      "stake": 11,
+      "towin": 133.38,
+      "accepted_date_pt": "2026-12-20",
+      "legs": [
+        {
+          "type": "tot",
+          "game": "PIT1220",
+          "ou": "u",
+          "line": 39.5,
+          "odds": null,
+          "lab": "U39.5",
+          "needs": "39 or fewer total points, Ravens + Steelers (under 39½)"
+        },
+        {
+          "type": "sp",
+          "game": "PIT1220",
+          "side": "h",
+          "line": -2.5,
+          "odds": null,
+          "lab": "PIT",
+          "needs": "Pittsburgh Steelers win by 3 or more (-2½ vs Baltimore)"
+        },
+        {
+          "type": "tot",
+          "game": "TEN1220",
+          "ou": "u",
+          "line": 46.5,
+          "odds": null,
+          "lab": "U46.5",
+          "needs": "46 or fewer total points, Colts + Titans (under 46½)"
+        },
+        {
+          "type": "sp",
+          "game": "TEN1220",
+          "side": "h",
+          "line": -1.5,
+          "odds": null,
+          "lab": "TEN",
+          "needs": "Tennessee Titans win by 2 or more (-1½ vs Indianapolis)"
         }
       ]
     }
