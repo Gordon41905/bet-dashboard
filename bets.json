@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-19.2",
+  "version": "2026-12-19.3",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -962,6 +962,16 @@
       "Buffalo Bills",
       "Chicago Bears",
       "20261219"
+    ],
+    "MIN1220": [
+      "Minnesota Vikings",
+      "Detroit Lions",
+      "20261220"
+    ],
+    "CAR1220": [
+      "Carolina Panthers",
+      "Cincinnati Bengals",
+      "20261220"
     ]
   },
   "tickets": [
@@ -12267,6 +12277,83 @@
       "stake": 22,
       "towin": 22,
       "legs": [
+        {
+          "type": "sp",
+          "game": "BUF1219",
+          "side": "a",
+          "line": 3,
+          "odds": 100,
+          "lab": "CHI",
+          "needs": "Chicago Bears win, or lose by 2 or fewer (+3 at Buffalo; lose by exactly 3 pushes)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1025551761",
+      "sport": "NFL",
+      "stake": 22,
+      "towin": 55.66,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "MIN1220",
+          "side": "a",
+          "line": 4.5,
+          "odds": -115,
+          "lab": "DET",
+          "needs": "Detroit Lions win, or lose by 4 or fewer (+4½ at Minnesota)"
+        },
+        {
+          "type": "sp",
+          "game": "CAR1220",
+          "side": "h",
+          "line": 3.5,
+          "odds": -112,
+          "lab": "CAR",
+          "needs": "Carolina Panthers win, or lose by 3 or fewer (+3½ vs Cincinnati)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1025551580",
+      "sport": "NFL",
+      "stake": 22,
+      "towin": 34.54,
+      "legs": [
+        {
+          "type": "ml",
+          "game": "BUF1219",
+          "side": "a",
+          "odds": 157,
+          "lab": "CHI",
+          "needs": "Chicago Bears beat the Buffalo Bills (moneyline)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1025551496",
+      "sport": "CFB",
+      "stake": 11,
+      "towin": 69.63,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "MIA1219",
+          "side": "h",
+          "line": -8.5,
+          "odds": -110,
+          "lab": "MIA",
+          "needs": "Miami win by 9 or more (-8½ vs Texas Tech, CFP First Round)"
+        },
+        {
+          "type": "tot",
+          "game": "MIA1219",
+          "ou": "u",
+          "line": 61.5,
+          "odds": -110,
+          "lab": "U61.5",
+          "needs": "61 or fewer total points, Texas Tech + Miami (under 61½)"
+        },
         {
           "type": "sp",
           "game": "BUF1219",
