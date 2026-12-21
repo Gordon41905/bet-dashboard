@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-21.1",
+  "version": "2026-12-21.2",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -12803,6 +12803,24 @@
           "needs": "60 or more total points, Western Michigan + Texas State (over 59½, buying ½)"
         }
       ]
+    },
+    {
+      "ticket_id": "1026090935",
+      "sport": "NCAAB",
+      "stake": 22,
+      "towin": 19.13,
+      "accepted_date_pt": "2026-12-21",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "SCU1221",
+          "side": "h",
+          "line": 4.5,
+          "odds": null,
+          "lab": "SCU",
+          "needs": "Santa Clara win, or lose by 4 or fewer (+4½ vs Boise State, live)"
+        }
+      ]
     }
   ],
   "futures": [
@@ -13148,6 +13166,11 @@
       "Western Illinois Leathernecks",
       "Tennessee State Tigers",
       "20261211"
+    ],
+    "SCU1221": [
+      "Santa Clara Broncos",
+      "Boise State Broncos",
+      "20261221"
     ]
   },
   "featured_ticket_ids": [
