@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-20.2",
+  "version": "2026-12-21.1",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -575,6 +575,11 @@
       "Miami Hurricanes",
       "Texas Tech Red Raiders",
       "20261219"
+    ],
+    "TXST1221": [
+      "Texas State Bobcats",
+      "Western Michigan Broncos",
+      "20261221"
     ]
   },
   "nfl_games": {
@@ -991,6 +996,16 @@
     "LAR1220": [
       "Los Angeles Rams",
       "Dallas Cowboys",
+      "20261220"
+    ],
+    "KC1221": [
+      "Kansas City Chiefs",
+      "New England Patriots",
+      "20261221"
+    ],
+    "ARI1220": [
+      "Arizona Cardinals",
+      "New York Jets",
       "20261220"
     ]
   },
@@ -12544,6 +12559,248 @@
           "odds": null,
           "lab": "TEN",
           "needs": "Tennessee Titans win by 2 or more (-1½ vs Indianapolis)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1026055883",
+      "sport": "CFB",
+      "stake": 33,
+      "towin": 28.7,
+      "accepted_date_pt": "2026-12-21",
+      "settled": "2026-12-21",
+      "bookmaker_status": "WON",
+      "legs": [
+        {
+          "type": "nt",
+          "game": "TXST1221",
+          "odds": -115,
+          "lab": "1H O30.5",
+          "needs": "31 or more total points in the 1st half, Western Michigan + Texas State (1st half over 30½)",
+          "ntxt": "1st half: Western Michigan 7, Texas State 37 (ESPN linescores), total 44; over 30½ won",
+          "nres": "WON"
+        }
+      ],
+      "bookmaker_settlement": {
+        "result": "WON",
+        "actual_return": 61.7,
+        "graded_at": "2026-12-21",
+        "source": "BetOnline Graded screenshot Dec 21 2:23 PM PT",
+        "note": "1st-half total. $33 + $28.70 = $61.70 returned."
+      }
+    },
+    {
+      "ticket_id": "1025853871",
+      "sport": "NFL",
+      "stake": 44,
+      "towin": 112.85,
+      "accepted_date_pt": "2026-12-20",
+      "settled": "2026-12-21",
+      "bookmaker_status": "WON",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "MIN1220",
+          "side": "a",
+          "line": 3.5,
+          "odds": -110,
+          "lab": "DET",
+          "needs": "Detroit Lions win, or lose by 3 or fewer (+3½ at Minnesota)"
+        },
+        {
+          "type": "tot",
+          "game": "MIN1220",
+          "ou": "o",
+          "line": 46,
+          "odds": -115,
+          "lab": "O46",
+          "needs": "47 or more total points, Detroit + Minnesota (over 46; exactly 46 pushes)"
+        }
+      ],
+      "bookmaker_settlement": {
+        "result": "WON",
+        "actual_return": 156.85,
+        "graded_at": "2026-12-21",
+        "source": "BetOnline Graded screenshot + video Dec 21 2:23-2:25 PM PT",
+        "note": "$44 + $112.85 = $156.85 returned. Book graded date 12/21."
+      }
+    },
+    {
+      "ticket_id": "1025853641",
+      "sport": "NFL",
+      "stake": 22,
+      "towin": 20,
+      "accepted_date_pt": "2026-12-20",
+      "settled": "2026-12-21",
+      "bookmaker_status": "WON",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "ARI1220",
+          "side": "a",
+          "line": -13.5,
+          "odds": null,
+          "lab": "NYJ",
+          "needs": "New York Jets win by 14 or more (-13½ at Arizona, live)"
+        }
+      ],
+      "bookmaker_settlement": {
+        "result": "WON",
+        "actual_return": 42.0,
+        "graded_at": "2026-12-21",
+        "source": "BetOnline Graded-tab video Dec 21 2:25 PM PT",
+        "note": "Live bet. Odds not shown. $22 + $20 = $42 returned."
+      }
+    },
+    {
+      "ticket_id": "1025555704",
+      "sport": "CFB",
+      "stake": 44,
+      "towin": 116.16,
+      "settled": "2026-12-20",
+      "bookmaker_status": "WON",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "MIA1219",
+          "side": "a",
+          "line": 8.5,
+          "odds": -110,
+          "lab": "TTU",
+          "needs": "Texas Tech win, or lose by 8 or fewer (+8½ at Miami, CFP First Round)"
+        },
+        {
+          "type": "tot",
+          "game": "MIA1219",
+          "ou": "o",
+          "line": 61.5,
+          "odds": -110,
+          "lab": "O61.5",
+          "needs": "62 or more total points, Texas Tech + Miami (over 61½)"
+        }
+      ],
+      "bookmaker_settlement": {
+        "result": "WON",
+        "actual_return": 160.16,
+        "graded_at": "2026-12-20",
+        "source": "BetOnline Graded screenshot Dec 21 2:27 PM PT",
+        "note": "$44 + $116.16 = $160.16 returned. Book accepted 12/20 omitted (game Sat Dec 19 PT)."
+      }
+    },
+    {
+      "ticket_id": "1026081480",
+      "sport": "CFB",
+      "stake": 15,
+      "towin": 10,
+      "accepted_date_pt": "2026-12-21",
+      "legs": [
+        {
+          "type": "nt",
+          "game": "TXST1221",
+          "odds": null,
+          "lab": "TXST 3Q -1.5",
+          "needs": "Texas State outscore Western Michigan by 2 or more in the 3rd quarter (3rd quarter -1½, live)",
+          "ntxt": "3rd quarter: Texas State 7, Western Michigan 10 (ESPN linescores); Texas State lost the quarter by 3, short of -1½; leg LOST",
+          "nres": "LOST"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1026074335",
+      "sport": "CFB",
+      "stake": 5,
+      "towin": 4.35,
+      "accepted_date_pt": "2026-12-21",
+      "legs": [
+        {
+          "type": "tot",
+          "game": "TXST1221",
+          "ou": "o",
+          "line": 67.5,
+          "odds": null,
+          "lab": "O67.5",
+          "needs": "68 or more total points, Western Michigan + Texas State (over 67½, live)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1026073831",
+      "sport": "NFL",
+      "stake": 33,
+      "towin": 66,
+      "accepted_date_pt": "2026-12-21",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "KC1221",
+          "side": "h",
+          "line": -10.5,
+          "odds": null,
+          "lab": "KC",
+          "needs": "Kansas City Chiefs win by 11 or more (-10½ vs New England)"
+        },
+        {
+          "type": "tot",
+          "game": "KC1221",
+          "ou": "o",
+          "line": 36.5,
+          "odds": null,
+          "lab": "O36.5",
+          "needs": "37 or more total points, New England + Kansas City (over 36½)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1026073633",
+      "sport": "NFL",
+      "stake": 11,
+      "towin": 9.17,
+      "accepted_date_pt": "2026-12-21",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "KC1221",
+          "side": "a",
+          "line": 11,
+          "odds": -120,
+          "lab": "NE",
+          "needs": "New England Patriots win, or lose by 10 or fewer (+11 at Kansas City, buying -½; lose by exactly 11 pushes)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1026055932",
+      "sport": "CFB",
+      "stake": 22,
+      "towin": 19.64,
+      "accepted_date_pt": "2026-12-21",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "TXST1221",
+          "side": "h",
+          "line": -16,
+          "odds": -112,
+          "lab": "TXST",
+          "needs": "Texas State win by 17 or more (-16 vs Western Michigan, Idaho Potato Bowl; win by exactly 16 pushes)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1026055257",
+      "sport": "CFB",
+      "stake": 11,
+      "towin": 9.17,
+      "accepted_date_pt": "2026-12-21",
+      "legs": [
+        {
+          "type": "tot",
+          "game": "TXST1221",
+          "ou": "o",
+          "line": 59.5,
+          "odds": -120,
+          "lab": "O59.5",
+          "needs": "60 or more total points, Western Michigan + Texas State (over 59½, buying ½)"
         }
       ]
     }
