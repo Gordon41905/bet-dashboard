@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-21.3",
+  "version": "2026-12-21.4",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -12897,6 +12897,23 @@
           "odds": -112,
           "lab": "KC",
           "needs": "Kansas City Chiefs win by 11 or more (-10½ vs New England)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1026137925",
+      "sport": "NFL",
+      "stake": 33,
+      "towin": 27.5,
+      "legs": [
+        {
+          "type": "sp",
+          "game": "KC1221",
+          "side": "h",
+          "line": -3.5,
+          "odds": null,
+          "lab": "KC",
+          "needs": "Kansas City Chiefs win by 4 or more (-3½ vs New England, live)"
         }
       ]
     }
