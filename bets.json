@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-25.2",
+  "version": "2026-12-25.3",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -14020,6 +14020,59 @@
           "odds": null,
           "lab": "O48.5",
           "needs": "49 or more total points, Green Bay + Chicago (over 48.5, same game parlay)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1027103410",
+      "sport": "NFL",
+      "stake": 11,
+      "towin": 26.4,
+      "accepted_date_pt": "2026-12-25",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "DEN1225",
+          "side": "h",
+          "line": 3.5,
+          "odds": null,
+          "lab": "DEN",
+          "needs": "Denver Broncos win, or lose by 3 or fewer (+3.5 vs Buffalo, same game parlay)"
+        },
+        {
+          "type": "tot",
+          "game": "DEN1225",
+          "ou": "u",
+          "line": 53.5,
+          "odds": null,
+          "lab": "U53.5",
+          "needs": "53 or fewer total points, Buffalo + Denver (under 53.5, same game parlay)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1027103099",
+      "sport": "NFL",
+      "stake": 33,
+      "towin": 62.7,
+      "accepted_date_pt": "2026-12-25",
+      "legs": [
+        {
+          "type": "ml",
+          "game": "DEN1225",
+          "side": "a",
+          "odds": null,
+          "lab": "BUF",
+          "needs": "Buffalo Bills win (moneyline at Denver, same game parlay)"
+        },
+        {
+          "type": "tot",
+          "game": "DEN1225",
+          "ou": "o",
+          "line": 53.5,
+          "odds": null,
+          "lab": "O53.5",
+          "needs": "54 or more total points, Buffalo + Denver (over 53.5, same game parlay)"
         }
       ]
     }
