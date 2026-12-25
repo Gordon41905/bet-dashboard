@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-25.1",
+  "version": "2026-12-25.2",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -13909,6 +13909,119 @@
         "source": "BetOnline Graded-tab video Dec 24 7:52 PM PT",
         "note": "Live bet. Odds not shown. Ticket number recovered from 8 fps frames (1026680350). $5 + $4.76 = $9.76 returned. Final: Air Force 31, UTSA 7 (Air Force won by 24, Armed Forces Bowl)."
       }
+    },
+    {
+      "ticket_id": "1027056149",
+      "sport": "Parlay",
+      "stake": 22,
+      "towin": 264.44,
+      "accepted_date_pt": "2026-12-25",
+      "legs": [
+        {
+          "type": "tot",
+          "game": "DEN1225",
+          "ou": "u",
+          "line": 52.5,
+          "odds": null,
+          "lab": "U52.5",
+          "needs": "52 or fewer total points, Buffalo + Denver (under 52.5, SGP 1)"
+        },
+        {
+          "type": "ml",
+          "game": "DEN1225",
+          "side": "h",
+          "odds": null,
+          "lab": "DEN",
+          "needs": "Denver Broncos win (moneyline vs Buffalo, SGP 1)"
+        },
+        {
+          "type": "ml",
+          "game": "CHI1225",
+          "side": "h",
+          "odds": null,
+          "lab": "CHI",
+          "needs": "Chicago Bears win (moneyline vs Green Bay, SGP 2)"
+        },
+        {
+          "type": "tot",
+          "game": "CHI1225",
+          "ou": "u",
+          "line": 47.5,
+          "odds": null,
+          "lab": "U47.5",
+          "needs": "47 or fewer total points, Green Bay + Chicago (under 47.5, SGP 2)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1026958266",
+      "sport": "Parlay",
+      "stake": 11,
+      "towin": 150.98,
+      "accepted_date_pt": "2026-12-25",
+      "legs": [
+        {
+          "type": "ml",
+          "game": "CHI1225",
+          "side": "h",
+          "odds": null,
+          "lab": "CHI",
+          "needs": "Chicago Bears win (moneyline vs Green Bay, SGP 1)"
+        },
+        {
+          "type": "tot",
+          "game": "CHI1225",
+          "ou": "o",
+          "line": 48.5,
+          "odds": null,
+          "lab": "O48.5",
+          "needs": "49 or more total points, Green Bay + Chicago (over 48.5, SGP 1)"
+        },
+        {
+          "type": "ml",
+          "game": "SEA1225",
+          "side": "a",
+          "odds": null,
+          "lab": "LAR",
+          "needs": "Los Angeles Rams win (moneyline at Seattle, SGP 2)"
+        },
+        {
+          "type": "tot",
+          "game": "SEA1225",
+          "ou": "o",
+          "line": 39.5,
+          "odds": null,
+          "lab": "O39.5",
+          "needs": "40 or more total points, Los Angeles + Seattle (over 39.5, SGP 2)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1026958033",
+      "sport": "NFL",
+      "stake": 22,
+      "towin": 57.2,
+      "accepted_date_pt": "2026-12-25",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "CHI1225",
+          "side": "h",
+          "line": -3.5,
+          "odds": null,
+          "lab": "CHI",
+          "needs": "Chicago Bears win by 4 or more (-3.5 vs Green Bay, same game parlay)"
+        },
+        {
+          "type": "tot",
+          "game": "CHI1225",
+          "ou": "o",
+          "line": 48.5,
+          "odds": null,
+          "lab": "O48.5",
+          "needs": "49 or more total points, Green Bay + Chicago (over 48.5, same game parlay)"
+        }
+      ]
     }
   ],
   "futures": [
