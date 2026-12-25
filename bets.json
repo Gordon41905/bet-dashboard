@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-25.3",
+  "version": "2026-12-25.4",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -14073,6 +14073,33 @@
           "odds": null,
           "lab": "O53.5",
           "needs": "54 or more total points, Buffalo + Denver (over 53.5, same game parlay)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1027114747",
+      "sport": "NFL",
+      "stake": 66,
+      "towin": 138.6,
+      "accepted_date_pt": "2026-12-25",
+      "legs": [
+        {
+          "type": "tot",
+          "game": "DEN1225",
+          "ou": "o",
+          "line": 52,
+          "odds": -123,
+          "lab": "O52",
+          "needs": "53 or more total points, Buffalo + Denver (over 52, buying ½; exactly 52 pushes)"
+        },
+        {
+          "type": "sp",
+          "game": "DEN1225",
+          "side": "h",
+          "line": 4,
+          "odds": -141,
+          "lab": "DEN",
+          "needs": "Denver Broncos win, or lose by 3 or fewer (+4 vs Buffalo, buying -1; lose by exactly 4 pushes)"
         }
       ]
     }
