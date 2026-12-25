@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-22.1",
+  "version": "2026-12-24.1",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -610,6 +610,16 @@
       "New Mexico Lobos",
       "Liberty Flames",
       "20261223"
+    ],
+    "TULN1224": [
+      "Tulane Green Wave",
+      "Wyoming Cowboys",
+      "20261224"
+    ],
+    "UNLV1224": [
+      "UNLV Rebels",
+      "San Diego State Aztecs",
+      "20261224"
     ]
   },
   "nfl_games": {
@@ -13598,6 +13608,303 @@
         "graded_at": "2026-12-22",
         "source": "BetOnline Graded-tab video Dec 22 11:16-11:17 PM PT",
         "note": "$11 + $27.13 = $38.13 returned. Final: Washington 41, Arizona State 23 (Washington won by 18)."
+      }
+    },
+    {
+      "ticket_id": "1026914626",
+      "sport": "NFL",
+      "stake": 11,
+      "towin": 93.5,
+      "accepted_date_pt": "2026-12-24",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "PHI1224",
+          "side": "h",
+          "line": 6.5,
+          "odds": null,
+          "lab": "PHI",
+          "needs": "Philadelphia Eagles win, or lose by 6 or fewer (+6.5 vs Houston, same game parlay)"
+        },
+        {
+          "type": "nt",
+          "game": "PHI1224",
+          "odds": null,
+          "lab": "Lemon TD",
+          "needs": "Makai Lemon scores a touchdown anytime (player prop, same game parlay)"
+        }
+      ]
+    },
+    {
+      "ticket_id": "1026890509",
+      "sport": "CFB",
+      "stake": 5,
+      "towin": 4.76,
+      "accepted_date_pt": "2026-12-24",
+      "settled": "2026-12-24",
+      "bookmaker_status": "LOST",
+      "legs": [
+        {
+          "type": "nt",
+          "game": "TULN1224",
+          "odds": null,
+          "lab": "TULN 3Q -0.5",
+          "needs": "Live: Tulane outscore Wyoming in the 3rd quarter (3rd quarter -0.5)",
+          "ntxt": "Live 3rd quarter side: Tulane -0.5; BetOnline shows Lost",
+          "nres": "LOST"
+        }
+      ],
+      "bookmaker_settlement": {
+        "result": "LOST",
+        "actual_return": 0,
+        "graded_at": "2026-12-24",
+        "source": "BetOnline Graded-tab video Dec 24 7:52 PM PT",
+        "note": "Live bet, 3rd quarter side. Odds not shown. ESPN linescores: 3rd quarter Wyoming 0, Tulane 0. Final: Wyoming 34, Tulane 26 (New Mexico Bowl)."
+      }
+    },
+    {
+      "ticket_id": "1026884424",
+      "sport": "CFB",
+      "stake": 11,
+      "towin": 11.0,
+      "accepted_date_pt": "2026-12-24",
+      "settled": "2026-12-24",
+      "bookmaker_status": "WON",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "TULN1224",
+          "side": "a",
+          "line": -7.5,
+          "odds": null,
+          "lab": "WYO",
+          "needs": "Wyoming win by 8 or more (-7.5 at Tulane, live)"
+        }
+      ],
+      "bookmaker_settlement": {
+        "result": "WON",
+        "actual_return": 22.0,
+        "graded_at": "2026-12-24",
+        "source": "BetOnline Graded-tab video Dec 24 7:52 PM PT",
+        "note": "Live bet. Odds not shown. $11 + $11.00 = $22.00 returned. Final: Wyoming 34, Tulane 26 (Wyoming won by 8, New Mexico Bowl)."
+      }
+    },
+    {
+      "ticket_id": "1026883902",
+      "sport": "CFB",
+      "stake": 22,
+      "towin": 55.44,
+      "accepted_date_pt": "2026-12-24",
+      "settled": "2026-12-24",
+      "bookmaker_status": "LOST",
+      "legs": [
+        {
+          "type": "tot",
+          "game": "UNLV1224",
+          "ou": "u",
+          "line": 51,
+          "odds": -112,
+          "lab": "U51",
+          "needs": "50 or fewer total points, San Diego State + UNLV (under 51, Hawai'i Bowl; exactly 51 pushes)",
+          "bookmaker_status": "LOST"
+        },
+        {
+          "type": "sp",
+          "game": "UNLV1224",
+          "side": "h",
+          "line": -5,
+          "odds": -116,
+          "lab": "UNLV",
+          "needs": "UNLV win by 6 or more (-5 vs San Diego State, Hawai'i Bowl)",
+          "bookmaker_status": "LOST"
+        }
+      ],
+      "bookmaker_settlement": {
+        "result": "LOST",
+        "actual_return": 0,
+        "graded_at": "2026-12-24",
+        "source": "BetOnline Graded-tab video Dec 24 7:52 PM PT",
+        "note": "Parlay (2). Frames show both legs marked Lost on BetOnline, including UNLV -5, even though straight ticket 1026883805 on UNLV -5 -116 is Won. Book graded date 12/25/26 (ET). Final: UNLV 47, San Diego State 25 (total 72; UNLV won by 22, Hawai'i Bowl)."
+      }
+    },
+    {
+      "ticket_id": "1026883805",
+      "sport": "CFB",
+      "stake": 22,
+      "towin": 18.97,
+      "accepted_date_pt": "2026-12-24",
+      "settled": "2026-12-24",
+      "bookmaker_status": "WON",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "UNLV1224",
+          "side": "h",
+          "line": -5,
+          "odds": -116,
+          "lab": "UNLV",
+          "needs": "UNLV win by 6 or more (-5 vs San Diego State, Hawai'i Bowl)"
+        }
+      ],
+      "bookmaker_settlement": {
+        "result": "WON",
+        "actual_return": 40.97,
+        "graded_at": "2026-12-24",
+        "source": "BetOnline Graded-tab video Dec 24 7:52 PM PT",
+        "note": "Ticket number recovered from 8 fps frames (1026883805). $22 + $18.97 = $40.97 returned. Book graded date 12/25/26 (ET). Final: UNLV 47, San Diego State 25 (UNLV won by 22, Hawai'i Bowl)."
+      }
+    },
+    {
+      "ticket_id": "1026721145",
+      "sport": "CFB",
+      "stake": 77,
+      "towin": 187.11,
+      "settled": "2026-12-23",
+      "bookmaker_status": "LOST",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "UNM1223",
+          "side": "h",
+          "line": 2,
+          "odds": -110,
+          "lab": "UNM",
+          "needs": "New Mexico win by 3 or more (+2 vs Liberty, Frisco Bowl; win by exactly 2 pushes)",
+          "bookmaker_status": "LOST"
+        },
+        {
+          "type": "tot",
+          "game": "UNM1223",
+          "ou": "u",
+          "line": 46,
+          "odds": -125,
+          "lab": "U46",
+          "needs": "45 or fewer total points, Liberty + New Mexico (under 46, buying -1, Frisco Bowl; exactly 46 pushes)",
+          "bookmaker_status": "LOST"
+        }
+      ],
+      "bookmaker_settlement": {
+        "result": "LOST",
+        "actual_return": 0,
+        "graded_at": "2026-12-24",
+        "source": "BetOnline Graded-tab video Dec 24 7:52 PM PT",
+        "note": "Parlay (2). Both legs marked Lost on BetOnline. Book accepted 12/24/26 omitted (game Dec 23 PT). Final: New Mexico 34, Liberty 20 (total 54; New Mexico won by 14, Frisco Bowl)."
+      }
+    },
+    {
+      "ticket_id": "1026719370",
+      "sport": "CFB",
+      "stake": 32.69,
+      "towin": 84.99,
+      "settled": "2026-12-23",
+      "bookmaker_status": "WON",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "UNM1223",
+          "side": "h",
+          "line": 2.5,
+          "odds": null,
+          "lab": "UNM",
+          "needs": "New Mexico win, or lose by 2 or fewer (+2.5 vs Liberty, same game parlay, Frisco Bowl)"
+        },
+        {
+          "type": "tot",
+          "game": "UNM1223",
+          "ou": "o",
+          "line": 45.5,
+          "odds": null,
+          "lab": "O45.5",
+          "needs": "46 or more total points, New Mexico + Liberty (over 45.5, same game parlay, Frisco Bowl)"
+        }
+      ],
+      "bookmaker_settlement": {
+        "result": "WON",
+        "actual_return": 117.68,
+        "graded_at": "2026-12-24",
+        "source": "BetOnline Graded-tab video Dec 24 7:52 PM PT",
+        "note": "Same game parlay. Leg odds not shown. Frame shows To win $84.99; $32.69 + $84.99 = $117.68 returned. Book accepted 12/24/26 (game Dec 23 PT) omitted. Final: New Mexico 34, Liberty 20 (total 54; New Mexico won by 14, Frisco Bowl)."
+      }
+    },
+    {
+      "ticket_id": "1026680865",
+      "sport": "CFB",
+      "stake": 22,
+      "towin": 16.92,
+      "accepted_date_pt": "2026-12-23",
+      "settled": "2026-12-23",
+      "bookmaker_status": "LOST",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "AF1223",
+          "side": "a",
+          "line": 15.5,
+          "odds": null,
+          "lab": "UTSA",
+          "needs": "UTSA win, or lose by 15 or fewer (+15.5 at Air Force, live, Armed Forces Bowl)"
+        }
+      ],
+      "bookmaker_settlement": {
+        "result": "LOST",
+        "actual_return": 0,
+        "graded_at": "2026-12-24",
+        "source": "BetOnline Graded-tab video Dec 24 7:52 PM PT",
+        "note": "Live bet. Odds not shown. Final: Air Force 31, UTSA 7 (Air Force won by 24, Armed Forces Bowl)."
+      }
+    },
+    {
+      "ticket_id": "1026680621",
+      "sport": "CFB",
+      "stake": 11,
+      "towin": 8.8,
+      "accepted_date_pt": "2026-12-23",
+      "settled": "2026-12-23",
+      "bookmaker_status": "WON",
+      "legs": [
+        {
+          "type": "tot",
+          "game": "AF1223",
+          "ou": "u",
+          "line": 55.5,
+          "odds": null,
+          "lab": "U55.5",
+          "needs": "55 or fewer total points, UTSA + Air Force (under 55.5, live, Armed Forces Bowl)"
+        }
+      ],
+      "bookmaker_settlement": {
+        "result": "WON",
+        "actual_return": 19.8,
+        "graded_at": "2026-12-24",
+        "source": "BetOnline Graded-tab video Dec 24 7:52 PM PT",
+        "note": "Live bet. Odds not shown. Details recovered from 8 fps frames: $11.00 to win $8.80, return $19.80, Type Live. Final: Air Force 31, UTSA 7 (total 38, Armed Forces Bowl)."
+      }
+    },
+    {
+      "ticket_id": "1026680350",
+      "sport": "CFB",
+      "stake": 5,
+      "towin": 4.76,
+      "accepted_date_pt": "2026-12-23",
+      "settled": "2026-12-23",
+      "bookmaker_status": "WON",
+      "legs": [
+        {
+          "type": "sp",
+          "game": "AF1223",
+          "side": "h",
+          "line": -15.5,
+          "odds": null,
+          "lab": "AF",
+          "needs": "Air Force win by 16 or more (-15.5 vs UTSA, live, Armed Forces Bowl)"
+        }
+      ],
+      "bookmaker_settlement": {
+        "result": "WON",
+        "actual_return": 9.76,
+        "graded_at": "2026-12-24",
+        "source": "BetOnline Graded-tab video Dec 24 7:52 PM PT",
+        "note": "Live bet. Odds not shown. Ticket number recovered from 8 fps frames (1026680350). $5 + $4.76 = $9.76 returned. Final: Air Force 31, UTSA 7 (Air Force won by 24, Armed Forces Bowl)."
       }
     }
   ],
