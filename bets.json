@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-24.1",
+  "version": "2026-12-25.1",
   "cfb_games": {
     "BG": [
       "Bowling Green",
@@ -13631,9 +13631,12 @@
           "game": "PHI1224",
           "odds": null,
           "lab": "Lemon TD",
-          "needs": "Makai Lemon scores a touchdown anytime (player prop, same game parlay)"
+          "needs": "Makai Lemon scores a touchdown anytime (player prop, same game parlay)",
+          "nres": "LOST",
+          "ntxt": "ESPN boxscore (401873140): Makai Lemon played (4 rec, 34 yds, 0 TD) in Eagles 13-17 Texans; anytime TD leg LOST"
         }
-      ]
+      ],
+      "settled": "2026-12-24"
     },
     {
       "ticket_id": "1026890509",
